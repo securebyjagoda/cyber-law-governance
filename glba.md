@@ -13,7 +13,7 @@ Although GLBA is most commonly associated with banks and traditional financial i
 
 ---
 
-## Why It Matters
+## Significance
 
 Financial information is often one of the most valuable and sensitive categories of information collected during due diligence.
 
@@ -61,7 +61,7 @@ When this information can be linked to an identifiable individual or customer, i
 
 ## Key Requirements
 
-GLBA contains two major components relevant to due diligence activities.
+Two major components are especially relevant for due diligence processes:
 
 ### Privacy Rule
 
@@ -112,8 +112,6 @@ Organizations frequently collect and analyze financial information to determine:
 - Bankruptcy history
 - Investment risk
 - Ability to satisfy contractual obligations
-
-Because this information often contains protected financial data, GLBA governs how the information may be collected, stored, accessed, shared, and ultimately disposed of.
 
 The law therefore directly influences the governance and security requirements associated with financial due diligence activities.
 

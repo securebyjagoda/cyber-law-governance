@@ -8,17 +8,17 @@ classes: wide
 ## Overview
 
 Massachusetts General Laws Chapter 93H is the Commonwealth's primary data breach notification law. It governs how organizations must respond when personal information belonging to Massachusetts residents is accessed, used, disclosed, or acquired without authorization.
-For organizations conducting third-party due diligence, background screening, and vendor assessments, MGL c. 93H plays a critical role because the process often involves collecting and maintaining sensitive personal information that may be subject to breach notification obligations.
+For organizations conducting third-party due diligence, background screening, and vendor assessments, M.G.L. c. 93H plays a critical role because the process often involves collecting and maintaining sensitive personal information that may be subject to breach notification obligations.
 
 ---
 
-## Why It Matters
+## Significance
 
 Due diligence processes routinely involve collecting identity information, financial information, background screening information, ownership records, and other sensitive data elements. If this information is compromised, organizations may be legally required to notify regulators and affected individuals.
 
 Because due diligence data is often highly sensitive and centralized within screening systems, a breach involving this information may create significant legal, operational, financial, and reputational consequences.
 
-MGL c. 93H helps ensure that organizations respond appropriately to security incidents while providing transparency to affected individuals whose information may have been exposed.
+M.G.L. c. 93H helps ensure that organizations respond appropriately to security incidents while providing transparency to affected individuals whose information may have been exposed.
 
 ---
 
@@ -26,7 +26,7 @@ MGL c. 93H helps ensure that organizations respond appropriately to security inc
 
 MGL c. 93H applies to any person, business, organization, or entity that owns, licenses, stores, maintains, or processes personal information relating to Massachusetts residents.
 
-The law applies regardless of where the organization is physically located. The determining factor is whether information belonging to Massachusetts residents is involved.
+Jurisdiction is based on the residency of the individual whose information is being processed, rather than the physical location of the organization handling the information.
 
 Organizations conducting due diligence activities may therefore fall within the scope of the law whenever they collect, store, or maintain personal information as part of vendor screening, contractor screening, investor due diligence, or related risk assessment activities.
 
@@ -60,9 +60,9 @@ Many of these data elements can appear during due diligence and background scree
 
 ## Key Requirements
 
-The primary purpose of MGL c. 93H is to establish breach notification obligations.
+The primary purpose of M.G.L. c. 93H is to establish breach notification obligations.
 
-When a security breach involving protected information occurs, organizations may be required to notify:
+When a security breach involving protected information occurs, organizations are required to notify:
 
 - The Massachusetts Attorney General
 - The Office of Consumer Affairs and Business Regulation (OCABR)
@@ -78,7 +78,7 @@ The law therefore creates obligations not only to detect incidents, but also to 
 
 ## Relationship to Due Diligence
 
-Due diligence processes frequently involve collecting information that falls directly within the scope of MGL c. 93H.
+Due diligence processes frequently involve collecting information that falls directly within the scope of M.G.L. c. 93H.
 
 Examples include:
 
@@ -97,16 +97,16 @@ A breach involving due diligence records may trigger notification obligations ev
 
 ## Relationship to Other Laws
 
-MGL c. 93H works closely with several other laws relevant to due diligence activities.
+M.G.L. c. 93H works closely with several other laws relevant to due diligence activities.
 
 Most notably, it is closely connected to 201 CMR 17.00.
-While 201 CMR 17.00 establishes the security safeguards organizations should implement to prevent breaches, MGL c. 93H defines what organizations must do when a breach occurs. Together, these laws form the foundation of Massachusetts data protection requirements.
+While 201 CMR 17.00 establishes the security safeguards organizations should implement to prevent breaches, M.G.L. c. 93H defines what organizations must do when a breach occurs. Together, these laws form the foundation of Massachusetts data protection requirements.
 
 The law also intersects with:
 
 - GLBA, which governs financial information.
 - FCRA, which governs consumer reports and background checks.
-- MGL c. 214 § 1B, which establishes privacy rights and limits unreasonable interference with personal information.
+- M.G.L. c. 214 § 1B, which establishes privacy rights and limits unreasonable interference with personal information.
 - GDPR, when organizations process information relating to individuals located within the European Union.
 
 ---
@@ -131,7 +131,7 @@ These governance practices help organizations prepare for security incidents and
 
 ## Cybersecurity Implications
 
-Compliance with MGL c. 93H requires organizations to develop the ability to detect, investigate, contain, document, and respond to security incidents.
+Compliance with M.G.L. c. 93H requires organizations to develop the ability to detect, investigate, contain, document, and respond to security incidents.
 
 Effective compliance is supported by cybersecurity practices such as:
 

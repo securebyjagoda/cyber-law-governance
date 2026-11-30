@@ -13,9 +13,9 @@ For organizations conducting third-party due diligence, the GDPR affects how inf
 
 ---
 
-## Why It Matters
+## Significance
 
-Unlike many U.S. laws that focus on specific industries or types of information, the GDPR establishes broad requirements governing both the collection and protection of personal data.
+GDPR establishes broad requirements governing both the collection and protection of personal data.
 
 For organizations conducting due diligence, the GDPR affects:
 
@@ -96,7 +96,7 @@ Activities involving criminal records, sanctions screening, third-party processo
 
 Although similarities exist, compliance with U.S. requirements does not automatically satisfy all GDPR obligations. For international real estate due diligence, the relationship between U.S. and EU laws laws becomes most visible during common indsutry processes and activities.
 
-The examples below illustrate important differences and how these laws intersect.
+Comparison with the U.S. state laws:
 
 {% include gdpr-comparison.html %}
 ---
@@ -113,13 +113,11 @@ Many GDPR obligations rely upon cybersecurity controls such as:
 - Data Loss Prevention
 - Third-Party Risk Assessment
 
-These controls are explored in the Security Controls section of this project.
-
 ---
 
-## Article Explorer
+## Relevant Articles
 
-The interactive explorer below examines the GDPR provisions that are most relevant to third-party due diligence and compares them to U.S. legal requirements.
+The GDPR articles that are most relevant to third-party due diligence, compared to U.S. legal requirements.
 
 {% include gdpr-articles.html %}
 
@@ -135,4 +133,4 @@ The interactive explorer below examines the GDPR provisions that are most releva
 
 ...
 
-	{% include law-page.html accent="eu" keep="Overview,Scope,Why It Matters,Key Articles,Official Text" %}
+	{% include law-page.html accent="eu" keep="Overview,Scope,Significance,Key Articles,Official Text" %}

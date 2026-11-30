@@ -5,7 +5,7 @@ layout: single
 classes: wide
 ---
 
-Explore how laws and regulations apply throughout the third-party due diligence workflow.
+State, federal, and international laws and regulations' applicability throughout the background check process.
 
 <div class="law-filter-bar">
 <label>
@@ -107,8 +107,6 @@ Explore how laws and regulations apply throughout the third-party due diligence 
 <div class="heat yes"></div>
 </div>
 </div>
-
-<p class="law-note" style="font size: 0.5rem;">Applicability is an educational mapping of this project's workflow, not legal advice.</p>
 
 ## Regulatory Reference Library
 
