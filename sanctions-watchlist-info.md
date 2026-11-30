@@ -27,7 +27,7 @@ Organizations use screening processes to comply with sanctions, anti-money laund
 
 ## Sensitivity Classification
 
-**Sensitivity Level:** High
+**Sensitivity Level:** Confidential
 
 Although largely derived from public sources, sanctions information may significantly impact eligibility decisions and therefore requires careful handling.
 

@@ -1,7 +1,7 @@
 - id: corporate
   name: "Corporate Information"
   level: 1
-  sensitivity: "Medium"
+  sensitivity: "Internal"
   url: /data/corporate-information/
   tagline: "Ownership, structure, and legitimacy of an organization."
   summary: "Information used to establish that an entity legally exists, who owns and controls it, and whether it can meet its obligations. It forms the foundation of most due diligence investigations."
@@ -21,8 +21,8 @@
 
 - id: identity
   name: "Identity & Personal Information"
-  level: 2
-  sensitivity: "High"
+  level: 3
+  sensitivity: "Restricted"
   url: /data/identity-personal-information/
   tagline: "Information that can identify an individual."
   summary: "Information that can identify, relate to, describe, or reasonably be associated with an individual. It is often the most heavily regulated data collected during due diligence."
@@ -42,7 +42,7 @@
 - id: legal
   name: "Legal & Regulatory Information"
   level: 2
-  sensitivity: "High"
+  sensitivity: "Confidential"
   url: /data/legal-regulatory-information/
   tagline: "Contracts, filings, audits, and regulatory history."
   summary: "Records used to evaluate compliance, legal obligations, contractual relationships, and regulatory history."
@@ -63,7 +63,7 @@
 - id: criminal
   name: "Criminal & Background Information"
   level: 3
-  sensitivity: "Very High"
+  sensitivity: "Restricted"
   url: /data/criminal-background-information/
   tagline: "Criminal history, litigation, and investigations."
   summary: "Information used to assess legal exposure, past misconduct, litigation, and criminal history associated with a third party. It is often one of the most sensitive categories processed during background checks."
@@ -85,7 +85,7 @@
 - id: financial
   name: "Financial Information"
   level: 2
-  sensitivity: "High"
+  sensitivity: "Confidential"
   url: /data/financial-information/
   tagline: "Financial health, credit, and fraud indicators."
   summary: "Data used to evaluate an organization's financial health, stability, creditworthiness, and ability to satisfy contractual obligations."
@@ -109,7 +109,7 @@
 - id: sanctions
   name: "Sanctions & Watchlist Information"
   level: 2
-  sensitivity: "High"
+  sensitivity: "Confidential"
   url: /data/sanctions-watchlist-information/
   tagline: "Sanctions lists, PEPs, and adverse media."
   summary: "Information used to identify restricted, prohibited, or high-risk individuals and organizations, in support of sanctions, anti-money laundering, and financial crime obligations."

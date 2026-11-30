@@ -28,7 +28,7 @@ This is often one of the most sensitive categories processed during background c
 
 ## Sensitivity Classification
 
-**Sensitivity Level:** Very High
+**Sensitivity Level:** Restricted
 
 Improper processing of criminal and legal information can create significant privacy, regulatory, and reputational risks.
 

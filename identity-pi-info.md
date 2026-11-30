@@ -32,7 +32,7 @@ This category often contains the most heavily regulated information collected du
 
 ## Sensitivity Classification
 
-**Sensitivity Level:** High
+**Sensitivity Level:** Restricted
 
 Identity information is frequently targeted by attackers because it can be used for:
 

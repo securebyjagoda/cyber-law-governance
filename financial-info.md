@@ -31,7 +31,7 @@ Organizations rely on financial information to assess financial risk, business v
 
 ## Sensitivity Classification
 
-**Sensitivity Level:** High
+**Sensitivity Level:** Confidential
 
 Financial information often contains confidential business information and, in some cases, nonpublic personal financial information protected by federal and state regulations.
 

@@ -30,7 +30,7 @@ It forms the foundation of most due diligence investigations.
 
 ## Sensitivity Classification
 
-**Sensitivity Level:** Medium
+**Sensitivity Level:** Internal
 
 Although less sensitive than personal information, corporate information may contain confidential business information and ownership details that require protection.
 
