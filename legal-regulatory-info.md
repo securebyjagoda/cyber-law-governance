@@ -5,8 +5,6 @@ layout: single
 classes: wide
 ---
 
-# Legal & Regulatory Information
-
 ## Overview
 
 Legal & Regulatory Information consists of records used to evaluate compliance, legal obligations, contractual relationships, and regulatory history.
@@ -29,11 +27,11 @@ Legal & Regulatory Information consists of records used to evaluate compliance, 
 
 **Sensitivity Level:** High
 
-These records frequently contain confidential business information, contractual obligations, and legal strategies.
+Legal documents, compliance reports, and litigation records can create business or legal risks if improperly handled and disclosed.
 
 ---
 
-## Why It Matters
+## Significance
 
 This information helps determine:
 
@@ -44,7 +42,7 @@ This information helps determine:
 
 ---
 
-## Recommended Governance Approach
+## Governance Approach
 
 Organizations should:
 

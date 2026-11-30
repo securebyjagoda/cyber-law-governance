@@ -5,8 +5,6 @@ layout: single
 classes: wide
 ---
 
-# Financial Information
-
 ## Overview
 
 Financial Information consists of data used to evaluate an organization's financial health, stability, creditworthiness, and ability to satisfy contractual obligations.
@@ -33,13 +31,13 @@ Organizations rely on financial information to assess financial risk, business v
 
 **Sensitivity Level:** Confidential
 
-Financial information often contains confidential business information and, in some cases, nonpublic personal financial information protected by federal and state regulations.
+Financial information often contains confidential business information and potentially nonpublic personal financial information protected by federal and state regulations.
 
-Improper handling may result in financial loss, fraud, competitive harm, regulatory enforcement, and unauthorized disclosure of sensitive information.
+Improper handling may result in legal and privacy implications.
 
 ---
 
-## Why It Matters
+## Significance
 
 Organizations use this information to:
 
@@ -65,7 +63,7 @@ Organizations should ensure:
 
 ---
 
-## Recommended Governance Approach
+## Governance Approach
 
 - Maintain a Written Information Security Program (WISP)
 - Establish a Data Retention Schedule

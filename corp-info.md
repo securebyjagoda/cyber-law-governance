@@ -5,8 +5,6 @@ layout: single
 classes: wide
 ---
 
-# Corporate Information
-
 ## Overview
 
 Corporate Information includes information used to establish the legitimacy, ownership, management, and operational structure of an organization.
@@ -32,11 +30,10 @@ It forms the foundation of most due diligence investigations.
 
 **Sensitivity Level:** Internal
 
-Although less sensitive than personal information, corporate information may contain confidential business information and ownership details that require protection.
-
+Corporate records, ownership information, organizational structures, and business registration documents are not highly sensitive but are not necessarily public.
 ---
 
-## Why It Matters
+## Significance
 
 Corporate information is used to determine:
 
@@ -47,7 +44,7 @@ Corporate information is used to determine:
 
 ---
 
-## Recommended Governance Approach
+## Governance Approach
 
 Organizations should:
 

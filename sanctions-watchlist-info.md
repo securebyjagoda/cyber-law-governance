@@ -5,8 +5,6 @@ layout: single
 classes: wide
 ---
 
-# Sanctions & Watchlist Information
-
 ## Overview
 
 Sanctions & Watchlist Information is used to identify restricted, prohibited, or high-risk individuals and organizations.
@@ -29,11 +27,11 @@ Organizations use screening processes to comply with sanctions, anti-money laund
 
 **Sensitivity Level:** Confidential
 
-Although largely derived from public sources, sanctions information may significantly impact eligibility decisions and therefore requires careful handling.
+Sanctions information may significantly impact eligibility decisions and therefore requires careful handling. Improper disclosure may lead to privacy implications.
 
 ---
 
-## Why It Matters
+## Significance
 
 Screening helps organizations:
 
@@ -44,7 +42,7 @@ Screening helps organizations:
 
 ---
 
-## Recommended Governance Approach
+## Governance Approach
 
 Organizations should:
 

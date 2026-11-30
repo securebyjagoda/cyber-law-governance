@@ -5,8 +5,6 @@ layout: single
 classes: wide
 ---
 
-# Criminal & Background Information
-
 ## Overview
 
 Criminal & Background Information consists of information used to assess legal exposure, past misconduct, litigation, and criminal history associated with a third party.
@@ -30,11 +28,11 @@ This is often one of the most sensitive categories processed during background c
 
 **Sensitivity Level:** Restricted
 
-Improper processing of criminal and legal information can create significant privacy, regulatory, and reputational risks.
+Improper processing of criminal and legal information can create significant privacy, regulatory, and reputational risks and implications.
 
 ---
 
-## Why It Matters
+## Significance
 
 Organizations use this information to:
 
@@ -58,7 +56,7 @@ Organizations should ensure:
 
 ---
 
-## Recommended Governance Approach
+## Governance Approach
 
 - Conduct a DPIA when appropriate
 - Document lawful basis for processing

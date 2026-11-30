@@ -5,8 +5,6 @@ layout: single
 classes: wide
 ---
 
-# Identity & Personal Information
-
 ## Overview
 
 Identity & Personal Information refers to information that can identify, relate to, describe, or reasonably be associated with an individual.
@@ -54,7 +52,7 @@ Identity information may qualify as:
 
 ---
 
-## Recommended Governance Approach
+## Governance Approach
 
 Organizations should:
 
