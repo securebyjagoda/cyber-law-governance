@@ -143,7 +143,6 @@ Monitoring
   </div>
 
 </div>
-<div class="workflow-arrow">→</div>
 
 <div id="phase2" class="phase-card">
   
@@ -258,7 +257,6 @@ Monitoring
   </div>
 
 </div>
-<div class="workflow-arrow">→</div>
 
 
 <div id="phase3" class="phase-card">
@@ -371,7 +369,6 @@ Monitoring
   </div>
 
 </div>
-<div class="workflow-arrow">→</div>
 
 
 <div id="phase4" class="phase-card">
@@ -483,7 +480,6 @@ Monitoring
   </div>
 
 </div>
-<div class="workflow-arrow">→</div>
 
 
 <div id="phase5" class="phase-card">
@@ -598,7 +594,6 @@ Monitoring
   </div>
 
 </div>
-<div class="workflow-arrow">→</div>
 
 
 <div id="phase6" class="phase-card">
