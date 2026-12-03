@@ -10,12 +10,11 @@ classes: wide
 
 <div class="wf-intro">
 
-What is Due Diligence?
-
-Third-party due diligence is a structured process used to collect, verify, and evaluate information about a vendor, investor, contractor, supplier, or other third party before entering or maintaining a business relationship.
-
+<p>Third-Party due diligence is a structured process used to collect, verify, and evaluate information about a vendor, contractor, supplier, or other third party before entering or maintaining a business relationship.
+</p>
+<p>
 The process helps organizations identify, assess, and manage risks associated with third-party relationships and the data collected throughout the due diligence process.
-
+</p>
 </div>
 
 ## Typical Workflow
@@ -55,7 +54,7 @@ Monitoring
 
 ---
 
-# Workflow Phases
+# Process Phases
 <div class="phase-grid">
 <div id="phase1" class="phase-card">
   
@@ -226,7 +225,6 @@ Monitoring
       <li>Unauthorized Disclosure</li>
       <li>Unauthorized Access</li>
       <li>Excessive Data Collection</li>
-      <li>Innacurate Records</li>
     </ul>
 </div>
 
@@ -336,7 +334,6 @@ Monitoring
       <li>Excessive Retention</li>
       <li>Automated Decision-Making</li>
       <li>Cross-Border Data Transfers</li>
-      <li>Innacurate Records</li>
     </ul>
 </div>
 
@@ -449,7 +446,6 @@ Monitoring
       <li>Unauthorized Access</li>
       <li>Data Breach</li>
       <li>Excessive Retention</li>
-      <li>Innacurate Financial Records</li>
     </ul>
 </div>
 
@@ -560,7 +556,6 @@ Monitoring
     <ul>
       <li>Unauthorized Disclosure</li>
       <li>Unauthorized Access</li>
-      <li>Innacurate Screening Results</li>
       <li>Cross-Border Data Transfers</li>
       <li>Excessive Retention</li>
     </ul>
@@ -657,7 +652,7 @@ Monitoring
 
     <ul>
       <li>Excessive Retention</li>
-      <li>Failure to Dispose od Data Securely</li>
+      <li>Failure to Dispose of Data Securely</li>
       <li>Unauthorized Access</li>
       <li>Unauthorized Disclosure</li>
       <li>Incomplete Audit Trails</li>
