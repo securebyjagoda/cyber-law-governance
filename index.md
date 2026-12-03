@@ -1,7 +1,7 @@
 ---
-layout: home
+layout: splash
 author_profile: false
-title: "Everything You Need to Know, In One Place."
+title: "Framework for governing third-party due diligence data."
 classes: wide
 ---
 
@@ -9,9 +9,7 @@ A centralized resource for understanding the governance of data collected in due
 
 ## Explore
 
-- Workflow Explorer
-- Data Classification Center
+- Third-Party Due Diligence Process
+- Data Classification
 - Laws & Regulations Library
 - Security Controls
-- Governance Framework
-- Assessment Tool
