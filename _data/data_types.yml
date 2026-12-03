@@ -5,7 +5,7 @@
   url: /data/corporate-information/
   tagline: "Ownership, structure, and legitimacy of an organization."
   summary: "Information used to establish that an entity legally exists, who owns and controls it, and whether it can meet its obligations. It forms the foundation of most due diligence investigations."
-  sensitive: "Less sensitive than personal information, but ownership details and confidential business information still need protection."
+  sensitive: "May contain ownership structures, business relationships, and operational details that could be misused if disclosed or accessed without authorization. Requires protection to ensure integrity and appropriate use during due diligence."
   typical: "Registration records, ownership and shareholder information, leadership, organizational structure."
   risks: "Excessive data collection, unauthorized access or disclosure, and inaccurate records."
   protect: "Verify information against authoritative sources, limit access, encrypt records, and log activity."
@@ -25,7 +25,7 @@
   sensitivity: "Restricted"
   url: /data/identity-personal-information/
   tagline: "Information that can identify an individual."
-  summary: "Information that can identify, relate to, describe, or reasonably be associated with an individual. It is often the most heavily regulated data collected during due diligence."
+  summary: "Information that can identify, relate to, or reasonably be associated with an individual. It is often the most heavily regulated data collected during due diligence."
   sensitive: "Frequently targeted by attackers for identity theft, account takeover, social engineering, and fraud."
   typical: "Names, dates of birth, addresses, Social Security numbers, driver's license and passport information."
   risks: "Identity theft, unauthorized access or disclosure, and excessive data collection."
@@ -46,7 +46,7 @@
   url: /data/legal-regulatory-information/
   tagline: "Contracts, filings, audits, and regulatory history."
   summary: "Records used to evaluate compliance, legal obligations, contractual relationships, and regulatory history."
-  sensitive: "Frequently contains confidential business information, contractual obligations, and legal strategies."
+  sensitive: "Contains confidential business information, contractual obligations, and legal strategies."
   typical: "Contracts, license and partnership agreements, regulatory filings, government audits, tax filings."
   risks: "Unauthorized access or disclosure, excessive retention, and inaccurate records."
   protect: "Restrict access to business need, keep retention schedules and audit trails, and encrypt records."
@@ -66,10 +66,10 @@
   sensitivity: "Restricted"
   url: /data/criminal-background-information/
   tagline: "Criminal history, litigation, and investigations."
-  summary: "Information used to assess legal exposure, past misconduct, litigation, and criminal history associated with a third party. It is often one of the most sensitive categories processed during background checks."
+  summary: "Information used to assess legal exposure, litigation, and criminal history associated with a third party. It is often one of the most sensitive categories processed during background checks."
   sensitive: "Improper processing can create significant privacy, regulatory, and reputational risks."
   typical: "Criminal records, court filings, litigation history, government investigations, enforcement actions."
-  risks: "Inaccurate records, automated decision-making, cross-border transfers, and excessive retention."
+  risks: "Automated decision-making, cross-border transfers, and excessive retention."
   protect: "Confirm the information is necessary and accurate, include human review in decisions, document retention, and restrict access."
   laws:
     - name: "FCRA"
@@ -89,10 +89,10 @@
   url: /data/financial-information/
   tagline: "Financial health, credit, and fraud indicators."
   summary: "Data used to evaluate an organization's financial health, stability, creditworthiness, and ability to satisfy contractual obligations."
-  sensitive: "Often contains confidential business information and, in some cases, nonpublic personal financial information protected by federal and state rules."
+  sensitive: "Often contains confidential business information and, in some cases, nonpublic personal financial information protected by federal and state regulations."
   typical: "Financial statements, credit reports, bankruptcy records, liabilities, cash flow reports."
   risks: "Data breach, unauthorized access or disclosure, excessive retention, and inaccurate records."
-  protect: "Maintain a WISP, limit access to need-to-know, document retention periods, and assess vendors."
+  protect: "Maintain a WISP, implement RBAC, document retention periods, and assess vendors."
   laws:
     - name: "GLBA"
       url: /laws/glba/
@@ -115,8 +115,8 @@
   summary: "Information used to identify restricted, prohibited, or high-risk individuals and organizations, in support of sanctions, anti-money laundering, and financial crime obligations."
   sensitive: "Largely derived from public sources, but results can affect eligibility decisions and need careful handling."
   typical: "OFAC, EU, and UN sanctions results, politically exposed persons, adverse media."
-  risks: "Inaccurate screening results, unauthorized disclosure, cross-border transfers, and excessive retention."
-  protect: "Follow escalation procedures, document screening decisions, re-screen periodically, and monitor continuously."
+  risks: "Unauthorized disclosure, cross-border transfers, and excessive retention."
+  protect: "Follow escalation procedures, document screening decisions, monitor continuously."
   laws:
     - name: "OFAC Sanctions Programs"
       url: /laws/ofac/

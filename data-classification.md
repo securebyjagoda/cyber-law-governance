@@ -49,8 +49,6 @@ Data classification is a critical stage of data management because it determines
 {% endfor %}
 </div>
 
-<p class="dc-note">Sensitivity ratings and handling guidance are an educational assessment for this project, not legal advice.</p>
-
 <script>
 
 var cards = document.querySelectorAll('.dc-card');
