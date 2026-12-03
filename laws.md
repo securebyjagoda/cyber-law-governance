@@ -108,6 +108,24 @@ State, federal, and international laws and regulations' applicability throughout
 </div>
 </div>
 
+## Cross-Border Transfer Map
+
+The matrix shows when each law applies across the workflow. This map shows which laws govern the moment data crosses a border during a background check: from the source in Germany, across the Atlantic, to the vendor and the Massachusetts company. Select a pin to see the rules at each stop.
+
+<div class="map-embed" id="data-flow-map">
+<iframe src="https://maphub.net/embed_h/BzfMY319p9TXHddF?panel=1&amp;panel_closed=1" title="Cross-border data transfer map: Berlin, the Atlantic crossing, Virginia, and Boston" loading="lazy" allowfullscreen></iframe>
+</div>
+
+<div class="map-links">
+<a href="{{ '/laws/gdpr/#art-44-46' | relative_url }}">GDPR Arts. 44-46</a>
+<a href="{{ '/laws/gdpr/#art-33' | relative_url }}">GDPR Art. 33</a>
+<a href="{{ '/laws/mgl-c93h/' | relative_url }}">M.G.L. c.93H</a>
+<a href="{{ '/security-controls/#third-party-risk-assessment' | relative_url }}">Third-Party Risk Assessment</a>
+<a href="{{ '/security-controls/#encryption' | relative_url }}">Encryption</a>
+</div>
+
+<p class="map-open"><a href="https://maphub.net/embed_h/BzfMY319p9TXHddF?panel=1" target="_blank" rel="noopener">Open the map full screen</a></p>
+
 ## Regulatory Reference Library
 
 <div class="law-card-grid">
