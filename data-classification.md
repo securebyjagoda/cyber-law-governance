@@ -1,6 +1,6 @@
 ---
 title: Data Classification Center
-permalink: /data-classification-center/
+permalink: /data-classification/
 layout: single
 classes: wide
 ---

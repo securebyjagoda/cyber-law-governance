@@ -2,20 +2,17 @@ main:
   - title: "Home"
     url: /
 
-  - title: "Workflow Explorer"
+  - title: "Due Diligence"
     url: /workflow/
 
   - title: "Data Classification"
-    url: /data-classification-center/
+    url: /data-classification/
 
   - title: "Laws & Regulations"
     url: /laws/
 
   - title: "Security Controls"
     url: /security-controls/
-
-  - title: "Assessment Tool"
-    url: /assessment/
 
   - title: "Resources"
     url: /resources/
