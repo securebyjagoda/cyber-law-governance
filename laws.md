@@ -5,7 +5,7 @@ layout: single
 classes: wide
 ---
 
-State, federal, and international laws and regulations' applicability throughout the background check process.
+Legal and regulatory frameworks that apply throughout the third-party due diligence process.
 
 <div class="law-filter-bar">
 <label>
@@ -34,7 +34,7 @@ State, federal, and international laws and regulations' applicability throughout
 
 <p id="law-count" class="law-count" aria-live="polite"></p>
 
-## Law-to-Workflow Matrix
+## Applicability Across Phases
 
 <div class="law-matrix">
 <div class="law-header">
@@ -108,9 +108,9 @@ State, federal, and international laws and regulations' applicability throughout
 </div>
 </div>
 
-## Cross-Border Transfer Map
+## Cross-Border Data Transfers
 
-The matrix shows when each law applies across the workflow. This map shows which laws govern the moment data crosses a border during a background check: from the source in Germany, across the Atlantic, to the vendor and the Massachusetts company. Select a pin to see the rules at each stop.
+As organizations operate globally, cross-border data transfers are common in third-party due diligence. The map below provides an example of a Massachusetts company performing due diligence on a European vendor, highlighting the legal and governance requirements that apply as information is transferred internationally.
 
 <div class="map-embed" id="data-flow-map">
 <iframe src="https://maphub.net/embed_h/BzfMY319p9TXHddF?panel=1&amp;panel_closed=1" title="Cross-border data transfer map: Berlin, the Atlantic crossing, Virginia, and Boston" loading="lazy" allowfullscreen></iframe>

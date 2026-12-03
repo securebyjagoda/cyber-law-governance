@@ -1,11 +1,9 @@
 ---
-title: Data Classification Center
+title: Data Classification
 permalink: /data-classification/
 layout: single
 classes: wide
 ---
-
-<p class="dc-kicker">Classify. Govern. Protect.</p>
 
 Data classification is a critical stage of data management because it determines how information is governed and protected. Categorizing it based on sensitivity, associated risks, and compliance requirements, organizations can implement appropriate cybersecurity and governance controls to ensure data confidentiality, integrity, and security.
 
