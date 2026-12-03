@@ -2995,8 +2995,8 @@ html.lp-lock {
 
 }
 
-/* SHOW ONLY HOME IN TOP NAVIGATION */
+/* Hide every visible menu item except the first one (Home) */
 
-.greedy-nav .visible-links > li:not(:first-child) {
+.visible-links .masthead__menu-item:not(:first-child) {
   display: none !important;
 }
