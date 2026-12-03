@@ -93,7 +93,8 @@
 
 .phase-grid {
 
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   flex-direction: column;
 
   row-gap: 60px;
@@ -102,29 +103,39 @@
 
   margin-left: 0;
 
-  padding-bottom: 800px;
+  padding-bottom: 2rem;
 }
 
 .phase-card {
 
   position: relative;
 
-  width: 360px;
+  width: 100%;
 }
 
 .phase-front {
 
   width: 100%;
 
-  padding: 1rem;
+  padding: 1.25rem;
 
-  border-radius: 16px;
+  border-radius: 12px;
+
+  border-top: 4px solid rgba(255,255,255,.25);
 
   color: white;
+
+  transition: all .2s ease;
 
   box-shadow:
     0 10px 25px
     rgba(0,0,0,.15);
+}
+
+.phase-front:hover {
+
+  transform: translateY(-3px);
+
 }
 
 .phase-front h2 {
@@ -152,17 +163,35 @@
   text-decoration: underline;
 }
 
+.workflow-arrow {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 2rem;
+
+  color: #64748b;
+
+  opacity: .35;
+
+}
+
 /* POPUP */
 
 .phase-popup {
 
   position: absolute;
 
-  left: 400px;
+  left: 0;
 
-  top: 0;
+  top: 100%;
 
-  width: 720px;
+  width: 100%;
+
+  margin-top: 10px;
 
   background: #020617;
 
@@ -194,7 +223,7 @@
 
   display: grid;
 
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
 
   gap: 1rem 2rem;
 }
