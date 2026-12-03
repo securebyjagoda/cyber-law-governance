@@ -2994,9 +2994,3 @@ html.lp-lock {
   margin-top: 3rem;
 
 }
-
-/* SHOW ONLY HOME IN TOP NAVIGATION */
-
-.greedy-nav .visible-links > li:not(:first-child) {
-  display: none !important;
-}

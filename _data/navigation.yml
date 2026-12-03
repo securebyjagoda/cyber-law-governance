@@ -2,6 +2,9 @@ main:
   - title: "Home"
     url: /
 
+  - title: "Resources"
+    url: /resources/
+
   - title: "Due Diligence"
     url: /workflow/
 
@@ -13,6 +16,3 @@ main:
 
   - title: "Security Controls"
     url: /security-controls/
-
-  - title: "Resources"
-    url: /resources/
