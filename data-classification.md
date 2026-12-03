@@ -13,7 +13,7 @@ Data classification is a critical stage of data management because it determines
 {% for type in site.data.data_types %}<button type="button" class="dc-card lvl-{{ type.level }}" data-id="{{ type.id }}">
 <span class="dc-card-name">{{ type.name }}</span>
 <span class="dc-card-text">{{ type.tagline }}</span>
-<span class="dc-card-level"><span class="dc-bars">{% for i in (1..3) %}<i class="{% if i <= type.level %}on{% endif %}"></i>{% endfor %}</span>{{ type.sensitivity }} sensitivity</span>
+<span class="dc-card-level"><span class="dc-bars">{% for i in (1..3) %}<i class="{% if i <= type.level %}on{% endif %}"></i>{% endfor %}</span>{{ type.sensitivity }}</span>
 </button>
 {% endfor %}
 </div>
