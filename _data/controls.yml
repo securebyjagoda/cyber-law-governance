@@ -34,7 +34,7 @@
       ref: "§1 (breach definition)"
       kind: supports
       note: "Encrypted data is generally outside the definition of a breach unless the key was also compromised."
-  governance: "MIn many environments, encryption is provided through existing devices and third-party services. Organizations are responsible for verifying that encryption is enabled where sensitive information is stored, documenting key management decisions, and approving any exceptions through a formal process."
+  governance: "In many environments, encryption is provided through existing devices and third-party services. Organizations are responsible for verifying that encryption is enabled where sensitive information is stored, documenting key management decisions, and approving any exceptions through a formal process."
   csf: "PR.DS (Data Security)"
   nist80053: "SC-8, SC-12, SC-13, SC-28"
   cis: "Control 3"

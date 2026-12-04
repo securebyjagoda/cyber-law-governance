@@ -163,7 +163,6 @@ Laws, regulations, and industry frameworks require organizations to implement ap
 <p><b>Examples:</b> {{ it.examples }}</p>
 {% if it.controls.size > 0 %}<h4>Controls on this page</h4>
 <div class="asr-tags">{% for cid in it.controls %}{% assign ctl = site.data.controls | where: "id", cid | first %}<a href="#{{ cid }}">{{ ctl.name }}</a>{% endfor %}</div>{% endif %}
-{% if it.gap %}<p class="asr-gap">{{ it.gap }}</p>{% endif %}
 {% if it.links %}<h4>Related GDPR articles</h4>
 <div class="asr-tags">{% for l in it.links %}<a href="{{ l.url | relative_url }}">{{ l.name }}</a>{% endfor %}</div>{% endif %}
 </div>

@@ -34,7 +34,6 @@ soc2:
       summary: "Checks whether collected data is processed correctly, including how exceptions are handled."
       examples: "Data validation, authorization, and quality assurance."
       controls: []
-      gap: "No control in this library maps here directly."
     - id: privacy
       name: "Privacy"
       tag: "Optional"
@@ -62,6 +61,7 @@ soc2:
 iso27001:
   name: "ISO/IEC 27001"
   items_title: "Annex A: 93 controls in four themes"
+  intro: "Key ISO 27001 requirements, documents, and processes used to demonstrate how information security risks are identified, managed, and monitored."
   purpose: "The standard for information security management systems (ISMS). It defines the requirements an ISMS must meet and provides guidance for establishing, implementing, maintaining, and improving it."
   applies: "Any organization, of any size or sector, that wants to manage information security risk in a structured way, including vendors that hold customer data."
   value: "Certification declares that an organization has systems to manage the security risks of the data it owns or handles, and that it follows recognized best security practices. It ensures the ISMS protects the confidentiality, integrity, and availability of information, which makes it very relevant in due diligence."
