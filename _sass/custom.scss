@@ -1,42 +1,19 @@
 /* WORKFLOW EXPLORER */
 
 .wf-intro {
+
   padding: 1rem 0;
-  margin-bottom: 2rem;
+
+  margin-bottom: 1rem;
 }
 
-/* WORKFLOW DIAGRAM */
+.page__content .wf-hint {
 
-.workflow-diagram {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 14px;
-  margin: 2rem 0 3rem;
-}
+  margin: 0 0 .8rem 0;
 
-.workflow-step {
-  width: 160px;
-  height: 100px;
+  font-size: .85rem;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  text-align: center;
-
-  color: #fff !important;
-  text-decoration: none !important;
-
-  font-weight: 700;
-
-  border-radius: 14px;
-
-  transition: all .25s ease;
-}
-
-.workflow-step:hover {
-  transform: translateY(-4px);
+  color: #9ca3af;
 }
 
 /* PHASE COLORS */
@@ -89,144 +66,434 @@
   );
 }
 
-/* PHASES */
+/* PROCESS ROW */
 
-.phase-grid {
+.wf-steps {
 
-  display: flex;
-  flex-direction: column;
+  display: grid;
 
-  row-gap: 60px;
+  grid-template-columns: repeat(6, 1fr);
 
-  align-items: flex-start;
+  gap: 1rem;
 
-  margin-left: 0;
-
-  padding-bottom: 800px;
+  margin: 0 0 1.5rem 0;
 }
 
-.phase-card {
+.wf-step {
 
   position: relative;
 
-  width: 360px;
-}
+  display: flex;
 
-.phase-front {
+  flex-direction: column;
 
-  width: 100%;
+  align-items: center;
 
-  padding: 1rem;
+  gap: .4rem;
 
-  border-radius: 16px;
+  padding: .9rem .5rem;
 
-  color: white;
+  text-align: center;
 
-  box-shadow:
-    0 10px 25px
-    rgba(0,0,0,.15);
-}
-
-.phase-front h2 {
-
-  font-size: 1.6rem;
-
-  margin: 0 0 .25rem 0;
-}
-
-.phase-front h3 {
-
-  font-size: 1.1rem;
-
-  margin: 0 0 .8rem 0;
-}
-
-.phase-front p {
-
-  font-size: .95rem;
-}
-
-.phase-front a {
+  background: #1f232b;
 
   color: white;
-  text-decoration: underline;
+
+  border: 1px solid #3a3f4b;
+
+  border-top: 4px solid #3a3f4b;
+
+  border-radius: 12px;
+
+  font-family: inherit;
+
+  cursor: pointer;
+
+  transition: all .2s ease;
 }
 
-/* POPUP */
+.wf-step::after {
 
-.phase-popup {
+  content: "\203A";
 
   position: absolute;
 
-  left: 400px;
+  right: -1rem;
 
-  top: 0;
+  top: 50%;
 
-  width: 720px;
+  width: 1rem;
 
-  background: #020617;
+  transform: translateY(-50%);
 
-  color: white;
+  text-align: center;
 
-  padding: 1rem;
+  font-size: 1.3rem;
+
+  color: #6b7280;
+}
+
+.wf-step:last-child::after {
+
+  display: none;
+}
+
+.wf-step:hover {
+
+  background: #252a34;
+
+  transform: translateY(-3px);
+}
+
+.wf-step-num {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 28px;
+
+  height: 28px;
+
+  border-radius: 50%;
+
+  background: #2a2f39;
+
+  font-size: .8rem;
+
+  font-weight: 700;
+}
+
+.wf-step-name {
+
+  font-size: .85rem;
+
+  font-weight: 700;
+
+  line-height: 1.25;
+}
+
+.wf-step.c-blue {
+
+  border-top-color: #2563eb;
+}
+
+.wf-step.c-purple {
+
+  border-top-color: #7c3aed;
+}
+
+.wf-step.c-orange {
+
+  border-top-color: #ea580c;
+}
+
+.wf-step.c-teal {
+
+  border-top-color: #0f766e;
+}
+
+.wf-step.c-red {
+
+  border-top-color: #dc2626;
+}
+
+.wf-step.c-gray {
+
+  border-top-color: #64748b;
+}
+
+.wf-step.active .wf-step-num {
+
+  background: rgba(255,255,255,.25);
+}
+
+.wf-step.active.c-blue {
+
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+
+  border-color: #2563eb;
+}
+
+.wf-step.active.c-purple {
+
+  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+
+  border-color: #7c3aed;
+}
+
+.wf-step.active.c-orange {
+
+  background: linear-gradient(135deg, #ea580c, #c2410c);
+
+  border-color: #ea580c;
+}
+
+.wf-step.active.c-teal {
+
+  background: linear-gradient(135deg, #0f766e, #115e59);
+
+  border-color: #0f766e;
+}
+
+.wf-step.active.c-red {
+
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+
+  border-color: #dc2626;
+}
+
+.wf-step.active.c-gray {
+
+  background: linear-gradient(135deg, #475569, #334155);
+
+  border-color: #64748b;
+}
+
+/* PHASE PANEL */
+
+.wf-panel {
+
+  background: #1f232b;
+
+  border: 1px solid #3a3f4b;
 
   border-radius: 16px;
 
-  box-shadow:
-    0 20px 40px
-    rgba(0,0,0,.35);
+  overflow: hidden;
 
-  opacity: 0;
-  visibility: hidden;
-
-  transition: all .25s ease;
-
-  z-index: 9999;
+  margin-bottom: 2rem;
 }
 
-.phase-card:hover .phase-popup {
+.wf-panel[hidden] {
 
-  opacity: 1;
-  visibility: visible;
+  display: none;
 }
 
-.phase-popup-content {
+.wf-head {
+
+  padding: 1.2rem 1.5rem;
+
+  color: white;
+}
+
+.page__content .wf-head h2 {
+
+  margin: 0 0 .2rem 0;
+
+  padding: 0;
+
+  border: none;
+
+  font-size: 1.5rem;
+
+  color: white;
+}
+
+.page__content .wf-head h3 {
+
+  margin: 0 0 .6rem 0;
+
+  font-size: 1.1rem;
+
+  color: white;
+}
+
+.page__content .wf-head p {
+
+  margin: 0 0 .8rem 0;
+
+  color: white;
+}
+
+.page__content .wf-head h4 {
+
+  margin: 0 0 .3rem 0;
+
+  font-size: .75rem;
+
+  text-transform: uppercase;
+
+  letter-spacing: .06em;
+
+  color: rgba(255,255,255,.85);
+}
+
+.page__content .wf-head ul {
+
+  margin: 0;
+
+  padding-left: 1.2rem;
+}
+
+.wf-head a {
+
+  color: white;
+
+  text-decoration: underline;
+}
+
+.wf-body {
 
   display: grid;
 
   grid-template-columns: 1fr 1fr;
 
-  gap: 1rem 2rem;
+  gap: 1rem;
+
+  padding: 1.2rem 1.5rem;
 }
 
-.phase-popup h4 {
+.wf-box {
 
-  margin-top: 0;
-  margin-bottom: .35rem;
+  background: #252a34;
+
+  border-top: 3px solid #f59e0b;
+
+  border-radius: 12px;
+
+  padding: 1rem 1.2rem;
+}
+
+.wf-box.laws {
+
+  border-top-color: #2dd4bf;
+}
+
+.wf-box.risks {
+
+  border-top-color: #f87171;
+}
+
+.wf-box.gov {
+
+  border-top-color: #f59e0b;
+}
+
+.wf-box.ctl {
+
+  border-top-color: #38bdf8;
+}
+
+.page__content .wf-box h4 {
+
+  margin: 0 0 .5rem 0;
+
+  font-size: .75rem;
+
+  text-transform: uppercase;
+
+  letter-spacing: .06em;
+
+  color: #f59e0b;
+}
+
+.page__content .wf-box.laws h4 {
+
+  color: #2dd4bf;
+}
+
+.page__content .wf-box.risks h4 {
+
+  color: #f87171;
+}
+
+.page__content .wf-box.ctl h4 {
+
+  color: #38bdf8;
+}
+
+.page__content .wf-box ul {
+
+  margin: 0;
+
+  padding-left: 1.1rem;
+}
+
+.page__content .wf-box li {
+
+  margin-bottom: .25rem;
+}
+
+.wf-box a {
+
+  color: #2dd4bf;
+}
+
+.wf-nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 1rem;
+
+  padding: .8rem 1.5rem;
+
+  border-top: 1px solid #3a3f4b;
+}
+
+.wf-nav-btn {
+
+  background: transparent;
+
+  color: #9ca3af;
+
+  border: 1px solid #3a3f4b;
+
+  border-radius: 10px;
+
+  padding: .4rem .9rem;
+
+  font-family: inherit;
+
+  font-size: .85rem;
+
+  cursor: pointer;
+
+  transition: all .2s ease;
+}
+
+.wf-nav-btn:hover {
 
   color: white;
+
+  border-color: #9ca3af;
 }
 
-.phase-popup ul {
+.wf-nav-next {
 
-  margin-top: .25rem;
+  margin-left: auto;
 }
 
-.phase-popup li {
+/* WORKFLOW MOBILE */
 
-  font-size: .9rem;
+@media (max-width: 900px) {
 
-  margin-bottom: .1rem;
+  .wf-steps {
+
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .wf-step::after {
+
+    display: none;
+  }
+
+  .wf-body {
+
+    grid-template-columns: 1fr;
+  }
 }
 
-.phase-popup a {
+@media (max-width: 600px) {
 
-  color: #60a5fa;
-}
+  .wf-steps {
 
-.phase-popup a:hover {
-
-  text-decoration: underline;
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* LAWS FILTERS */

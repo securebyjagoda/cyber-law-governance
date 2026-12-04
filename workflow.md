@@ -18,676 +18,491 @@ The process helps organizations identify, assess, and manage risks associated wi
 </div>
 
 ## Typical Workflow
-<div class="workflow-diagram">
 
-<a href="#phase1" class="workflow-step phase-blue">
-Phase 1<br>
-Pre-Screening
-</a>
+<p class="wf-hint">Select a phase to see its data, laws, risks, governance requirements, and controls.</p>
 
-<a href="#phase2" class="workflow-step phase-purple">
-Phase 2<br>
-Verification
-</a>
+<div class="wf-steps">
+<button type="button" class="wf-step c-blue" data-id="phase1"><span class="wf-step-num">1</span><span class="wf-step-name">Pre-Screening</span></button>
+<button type="button" class="wf-step c-purple" data-id="phase2"><span class="wf-step-num">2</span><span class="wf-step-name">Verification</span></button>
+<button type="button" class="wf-step c-orange" data-id="phase3"><span class="wf-step-num">3</span><span class="wf-step-name">Criminal &amp; Legal</span></button>
+<button type="button" class="wf-step c-teal" data-id="phase4"><span class="wf-step-num">4</span><span class="wf-step-name">Financial</span></button>
+<button type="button" class="wf-step c-red" data-id="phase5"><span class="wf-step-num">5</span><span class="wf-step-name">Sanctions</span></button>
+<button type="button" class="wf-step c-gray" data-id="phase6"><span class="wf-step-num">6</span><span class="wf-step-name">Monitoring</span></button>
+</div>
 
-<a href="#phase3" class="workflow-step phase-orange">
-Phase 3<br>
-Criminal & Legal
-</a>
+<div class="wf-panels">
 
-<a href="#phase4" class="workflow-step phase-teal">
-Phase 4<br>
-Financial
-</a>
+<div id="phase1" class="wf-panel">
 
-<a href="#phase5" class="workflow-step phase-red">
-Phase 5<br>
-Sanctions
-</a>
+<div class="wf-head phase-blue">
+<h2>Phase 1</h2>
+<h3>Pre-Screening</h3>
+<p>Collecting basic information about the entity and establishing an initial risk profile.</p>
+<h4>Data Collected</h4>
+<ul>
+<li><a href="{{ '/data/corporate-information/' | relative_url }}">Corporate Information</a></li>
+<li><a href="{{ '/data/identity-personal-information/' | relative_url }}">Identity &amp; Personal Information</a></li>
+</ul>
+</div>
 
-<a href="#phase6" class="workflow-step phase-gray">
-Phase 6<br>
-Monitoring
-</a>
+<div class="wf-body">
+
+<div class="wf-box laws">
+<h4>Applicable Laws</h4>
+<ul>
+<li><a href="{{ '/laws/201-cmr-17/' | relative_url }}">201 CMR 17.00</a></li>
+<li><a href="{{ '/laws/mgl-c93h/' | relative_url }}">M.G.L. c.93H</a></li>
+</ul>
+</div>
+
+<div class="wf-box risks">
+<h4>Privacy &amp; Security Risks</h4>
+<ul>
+<li>Excessive Data Collection</li>
+<li>Unauthorized Access</li>
+<li>Unauthorized Disclosure</li>
+</ul>
+</div>
+
+<div class="wf-box gov">
+<h4>Governance Requirements</h4>
+<ul>
+<li>WISP</li>
+<li>Vendor Risk Assessment</li>
+</ul>
+</div>
+
+<div class="wf-box ctl">
+<h4>Cybersecurity Controls</h4>
+<ul>
+<li>Encryption</li>
+<li>Access Control</li>
+<li>Audit Logging</li>
+</ul>
+</div>
 
 </div>
 
----
-
-# Process Phases
-<div class="phase-grid">
-<div id="phase1" class="phase-card">
-  
-  <div class="phase-front phase-blue">
-
-    <h2>Phase 1</h2>
-
-    <h3>Pre-Screening</h3>
-
-    <p>
-      Collecting basic information about the entity and establishing an initial risk profile.
-    </p>
-
-    <h4>Data Collected</h4>
-
-    <ul>
-      <li>
-        <a href="{{ '/data/corporate-information/' | relative_url }}">
-          Corporate Information
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/data/identity-personal-information/' | relative_url }}">
-          Identity & Personal Information
-        </a>
-      </li>
-    </ul>
-
-  </div>
-
-  <div class="phase-popup">
-
-  <div class="phase-popup-content">
-
-  <div>
-    <h4>Applicable Laws</h4>
-
-    <ul>
-      <li>
-        <a href="{{ '/laws/201-cmr-17/' | relative_url }}">
-          201 CMR 17.00
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/laws/mgl-c93h/' | relative_url }}">
-          M.G.L. c.93H
-        </a>
-      </li>
-    </ul>
-  </div>
-
-  <div>
-    <h4>Privacy & Security Risks</h4>
-
-    <ul>
-      <li>Excessive Data Collection</li>
-      <li>Unauthorized Access</li>
-      <li>Unauthorized Disclosure</li>
-    </ul>
 </div>
 
-<div>
-    <h4>Governance Requirements</h4>
+<div id="phase2" class="wf-panel">
 
-    <ul>
-      <li>WISP</li>
-      <li>Vendor Risk Assessment</li>
-    </ul>
+<div class="wf-head phase-purple">
+<h2>Phase 2</h2>
+<h3>Verification</h3>
+<p>Validating information provided by the entity and establishing legitimacy.</p>
+<h4>Data Collected</h4>
+<ul>
+<li><a href="{{ '/data/corporate-information/' | relative_url }}">Corporate Information</a></li>
+<li><a href="{{ '/data/identity-personal-information/' | relative_url }}">Identity &amp; Personal Information</a></li>
+<li><a href="{{ '/data/legal-regulatory-information/' | relative_url }}">Legal &amp; Regulatory Information</a></li>
+</ul>
 </div>
 
-<div>
-    <h4>Cybersecurity Controls</h4>
+<div class="wf-body">
 
-    <ul>
-      <li>Encryption</li>
-      <li>Access Control</li>
-      <li>Audit Logging</li>
-    </ul>
-    </div>
+<div class="wf-box laws">
+<h4>Applicable Laws</h4>
+<ul>
+<li><a href="{{ '/laws/201-cmr-17/' | relative_url }}">201 CMR 17.00</a></li>
+<li><a href="{{ '/laws/mgl-c93h/' | relative_url }}">M.G.L. c.93H</a></li>
+<li>Corporate Transparency Act (CTA)</li>
+<li>GDPR Article 5</li>
+<li>GDPR Article 6</li>
+<li>GDPR Article 32</li>
+</ul>
+</div>
 
-    </div>
+<div class="wf-box risks">
+<h4>Privacy &amp; Security Risks</h4>
+<ul>
+<li>Identity Theft</li>
+<li>Unauthorized Disclosure</li>
+<li>Unauthorized Access</li>
+<li>Excessive Data Collection</li>
+</ul>
+</div>
 
-  </div>
+<div class="wf-box gov">
+<h4>Governance Requirements</h4>
+<ul>
+<li>Lawful Basis Assessment</li>
+<li>Vendor Risk Assessment</li>
+<li>Records of Processing Activities (ROPA)</li>
+<li>Data Retention Schedule</li>
+</ul>
+</div>
+
+<div class="wf-box ctl">
+<h4>Cybersecurity Controls</h4>
+<ul>
+<li>Authentication</li>
+<li>Access Control</li>
+<li>Encryption</li>
+<li>Audit Logging</li>
+</ul>
+</div>
 
 </div>
 
-<div id="phase2" class="phase-card">
-  
-  <div class="phase-front phase-purple">
-
-    <h2>Phase 2</h2>
-
-    <h3>Verification</h3>
-
-    <p>
-      Validating information provided by the entity and establishing legitimacy.
-    </p>
-
-    <h4>Data Collected</h4>
-
-    <ul>
-      <li>
-        <a href="{{ '/data/corporate-information/' | relative_url }}">
-          Corporate Information
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/data/identity-personal-information/' | relative_url }}">
-          Identity & Personal Information
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/data/legal-regulatory-information/' | relative_url }}">
-          Legal & Regulatory Information
-        </a>
-      </li>
-    </ul>
-
-  </div>
-
-  <div class="phase-popup">
-
-  <div class="phase-popup-content">
-
-  <div>
-    <h4>Applicable Laws</h4>
-
-    <ul>
-      <li>
-        <a href="{{ '/laws/201-cmr-17/' | relative_url }}">
-          201 CMR 17.00
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/laws/mgl-c93h/' | relative_url }}">
-          M.G.L. c.93H
-        </a>
-      </li>
-
-      <li>
-          Corporate Transparency Act (CTA)
-      </li>
-
-      <li>
-          GDPR Article 5
-      </li>
-
-      <li>
-          GDPR Article 6
-      </li>
-
-      <li>
-          GDPR Article 32
-      </li>
-    </ul>
-  </div>
-
-  <div>
-    <h4>Privacy & Security Risks</h4>
-
-    <ul>
-      <li>Identity Theft</li>
-      <li>Unauthorized Disclosure</li>
-      <li>Unauthorized Access</li>
-      <li>Excessive Data Collection</li>
-    </ul>
 </div>
 
-<div>
-    <h4>Governance Requirements</h4>
+<div id="phase3" class="wf-panel">
 
-    <ul>
-      <li>Lawful Basis Assessment</li>
-      <li>Vendor Risk Assessment</li>
-      <li>Records of Processing Activities (ROPA)</li>
-      <li>Data Retention Schedule</li>
-    </ul>
+<div class="wf-head phase-orange">
+<h2>Phase 3</h2>
+<h3>Criminal &amp; Legal Checks</h3>
+<p>Assessing criminal, legal, and regulatory exposure associated with the entity.</p>
+<h4>Data Collected</h4>
+<ul>
+<li><a href="{{ '/data/criminal-background-information/' | relative_url }}">Criminal &amp; Background Information</a></li>
+<li><a href="{{ '/data/legal-regulatory-information/' | relative_url }}">Legal &amp; Regulatory Information</a></li>
+</ul>
 </div>
 
-<div>
-    <h4>Cybersecurity Controls</h4>
+<div class="wf-body">
 
-    <ul>
-      <li>Authentication</li>
-      <li>Access Control</li>
-      <li>Encryption</li>
-      <li>Audit Logging</li>
-    </ul>
-    </div>
+<div class="wf-box laws">
+<h4>Applicable Laws</h4>
+<ul>
+<li><a href="{{ '/laws/201-cmr-17/' | relative_url }}">201 CMR 17.00</a></li>
+<li><a href="{{ '/laws/mgl-c93h/' | relative_url }}">M.G.L. c.93H</a></li>
+<li>Fair Credit Reporting Act (FCRA)</li>
+<li>GDPR Article 5</li>
+<li>GDPR Article 10</li>
+<li>GDPR Article 32</li>
+</ul>
+</div>
 
-    </div>
+<div class="wf-box risks">
+<h4>Privacy &amp; Security Risks</h4>
+<ul>
+<li>Unauthorized Disclosure</li>
+<li>Unauthorized Access</li>
+<li>Excessive Retention</li>
+<li>Automated Decision-Making</li>
+<li>Cross-Border Data Transfers</li>
+</ul>
+</div>
 
-  </div>
+<div class="wf-box gov">
+<h4>Governance Requirements</h4>
+<ul>
+<li>Data Protection Impact Assessment (DPIA)</li>
+<li>Lawful Basis Assessment</li>
+<li>Records of Processing Activities (ROPA)</li>
+<li>Human Review Procedure</li>
+<li>Data Retention Schedule</li>
+</ul>
+</div>
+
+<div class="wf-box ctl">
+<h4>Cybersecurity Controls</h4>
+<ul>
+<li>Encryption</li>
+<li>Access Control</li>
+<li>Security Monitoring</li>
+<li>Audit Logging</li>
+<li>Data Loss Prevention (DLP)</li>
+</ul>
+</div>
 
 </div>
 
-
-<div id="phase3" class="phase-card">
-  
-  <div class="phase-front phase-orange">
-
-    <h2>Phase 3</h2>
-
-    <h3>Criminal & Legal Checks</h3>
-
-    <p>
-      Assessing criminal, legal, and regulatory exposure associated with the entity.
-    </p>
-
-    <h4>Data Collected</h4>
-
-    <ul>
-      <li>
-        <a href="{{ '/data/criminal-background-information/' | relative_url }}">
-          Criminal & Background Information
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/data/legal-regulatory-information/' | relative_url }}">
-          Legal & Regulatory Information
-        </a>
-      </li>
-    </ul>
-
-  </div>
-
-  <div class="phase-popup">
-
-  <div class="phase-popup-content">
-
-  <div>
-    <h4>Applicable Laws</h4>
-
-    <ul>
-      <li>
-        <a href="{{ '/laws/201-cmr-17/' | relative_url }}">
-          201 CMR 17.00
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/laws/mgl-c93h/' | relative_url }}">
-          M.G.L. c.93H
-        </a>
-      </li>
-
-      <li>
-          Fair Credit Reporting Act (FCRA)
-      </li>
-
-      <li>
-          GDPR Article 5
-      </li>
-
-      <li>
-          GDPR Article 10
-      </li>
-
-      <li>
-          GDPR Article 32
-      </li>
-    </ul>
-  </div>
-
-  <div>
-    <h4>Privacy & Security Risks</h4>
-
-    <ul>
-      <li>Unauthorized Disclosure</li>
-      <li>Unauthorized Access</li>
-      <li>Excessive Retention</li>
-      <li>Automated Decision-Making</li>
-      <li>Cross-Border Data Transfers</li>
-    </ul>
 </div>
 
-<div>
-    <h4>Governance Requirements</h4>
+<div id="phase4" class="wf-panel">
 
-    <ul>
-      <li>Data Protection Impact Assessmnet (DPIA)</li>
-      <li>Lawful Basis Assessment</li>
-      <li>Records of Processing Activities (ROPA)</li>
-      <li>Human Review Procedure</li>
-      <li>Data Retention Schedule</li>
-    </ul>
+<div class="wf-head phase-teal">
+<h2>Phase 4</h2>
+<h3>Financial Checks</h3>
+<p>Evaluating financial health, stability, and financial risk.</p>
+<h4>Data Collected</h4>
+<ul>
+<li><a href="{{ '/data/financial-information/' | relative_url }}">Financial Information</a></li>
+<li><a href="{{ '/data/corporate-information/' | relative_url }}">Corporate Information</a></li>
+</ul>
 </div>
 
-<div>
-    <h4>Cybersecurity Controls</h4>
+<div class="wf-body">
 
-    <ul>
-      <li>Encryption</li>
-      <li>Access Control</li>
-      <li>Security Monitoring</li>
-      <li>Audit Logging</li>
-      <li>Data Loss Prevention (DLP)</li>
-    </ul>
-    </div>
+<div class="wf-box laws">
+<h4>Applicable Laws</h4>
+<ul>
+<li><a href="{{ '/laws/201-cmr-17/' | relative_url }}">201 CMR 17.00</a></li>
+<li><a href="{{ '/laws/mgl-c93h/' | relative_url }}">M.G.L. c.93H</a></li>
+<li><a href="{{ '/laws/glba/' | relative_url }}">Gramm-Leach-Bliley Act (GLBA)</a></li>
+<li>Fair Credit Reporting Act (FCRA)</li>
+<li>GDPR Article 5</li>
+<li>GDPR Article 32</li>
+</ul>
+</div>
 
-    </div>
+<div class="wf-box risks">
+<h4>Privacy &amp; Security Risks</h4>
+<ul>
+<li>Unauthorized Disclosure</li>
+<li>Unauthorized Access</li>
+<li>Data Breach</li>
+<li>Excessive Retention</li>
+</ul>
+</div>
 
-  </div>
+<div class="wf-box gov">
+<h4>Governance Requirements</h4>
+<ul>
+<li>Data Retention Schedule</li>
+<li>Vendor Risk Assessment</li>
+<li>Records of Processing Activities (ROPA)</li>
+<li>Written Information Security Program (WISP)</li>
+</ul>
+</div>
+
+<div class="wf-box ctl">
+<h4>Cybersecurity Controls</h4>
+<ul>
+<li>Encryption</li>
+<li>Access Control</li>
+<li>Audit Logging</li>
+<li>Security Monitoring</li>
+</ul>
+</div>
 
 </div>
 
-
-<div id="phase4" class="phase-card">
-  
-  <div class="phase-front phase-teal">
-
-    <h2>Phase 4</h2>
-
-    <h3>Financial Checks</h3>
-
-    <p>
-      Evaluating financial health, stability, and financial risk.
-    </p>
-
-    <h4>Data Collected</h4>
-
-    <ul>
-      <li>
-        <a href="{{ '/data/financial-information/' | relative_url }}">
-          Financial Information
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/data/corporate-information/' | relative_url }}">
-          Corporate Information
-        </a>
-      </li>
-    </ul>
-
-  </div>
-
-  <div class="phase-popup">
-
-  <div class="phase-popup-content">
-
-  <div>
-    <h4>Applicable Laws</h4>
-
-    <ul>
-      <li>
-        <a href="{{ '/laws/201-cmr-17/' | relative_url }}">
-          201 CMR 17.00
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/laws/mgl-c93h/' | relative_url }}">
-          M.G.L. c.93H
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/laws/glba/' | relative_url }}">
-          Gramm-Leach-Bliley Act (GLBA)
-        </a>
-      </li>
-
-      <li>
-          Fair Credit Reporting Act (FCRA)
-      </li>
-
-      <li>
-          GDPR Article 5
-      </li>
-
-      <li>
-          GDPR Article 32
-      </li>
-    </ul>
-  </div>
-
-  <div>
-    <h4>Privacy & Security Risks</h4>
-
-    <ul>
-      <li>Unauthorized Disclosure</li>
-      <li>Unauthorized Access</li>
-      <li>Data Breach</li>
-      <li>Excessive Retention</li>
-    </ul>
 </div>
 
-<div>
-    <h4>Governance Requirements</h4>
+<div id="phase5" class="wf-panel">
 
-    <ul>
-      <li>Data Retention Schedule (DPIA)</li>
-      <li>Vendor Risk Assessment</li>
-      <li>Records of Processing Activities (ROPA)</li>
-      <li>Written Information Security Program (WISP)</li>
-    </ul>
+<div class="wf-head phase-red">
+<h2>Phase 5</h2>
+<h3>Sanctions Screening</h3>
+<p>Identifying prohibited, restricted, or high-risk relationships.</p>
+<h4>Data Collected</h4>
+<ul>
+<li><a href="{{ '/data/sanctions-watchlist-information/' | relative_url }}">Sanctions &amp; Watchlist Information</a></li>
+<li><a href="{{ '/data/criminal-background-information/' | relative_url }}">Criminal &amp; Background Information</a></li>
+</ul>
 </div>
 
-<div>
-    <h4>Cybersecurity Controls</h4>
+<div class="wf-body">
 
-    <ul>
-      <li>Encryption</li>
-      <li>Access Control</li>
-      <li>Audit Logging</li>
-      <li>Security Monitoring</li>
-    </ul>
-    </div>
+<div class="wf-box laws">
+<h4>Applicable Laws</h4>
+<ul>
+<li><a href="{{ '/laws/201-cmr-17/' | relative_url }}">201 CMR 17.00</a></li>
+<li><a href="{{ '/laws/mgl-c93h/' | relative_url }}">M.G.L. c.93H</a></li>
+<li>OFAC Sanctions Programs</li>
+<li>Bank Secrecy Act (BSA)</li>
+<li>Anti-Money Laundering (AML) Requirements</li>
+<li>GDPR Article 5</li>
+<li>GDPR Article 32</li>
+</ul>
+</div>
 
-    </div>
+<div class="wf-box risks">
+<h4>Privacy &amp; Security Risks</h4>
+<ul>
+<li>Unauthorized Disclosure</li>
+<li>Unauthorized Access</li>
+<li>Cross-Border Data Transfers</li>
+<li>Excessive Retention</li>
+</ul>
+</div>
 
-  </div>
+<div class="wf-box gov">
+<h4>Governance Requirements</h4>
+<ul>
+<li>Continuous Monitoring Program</li>
+<li>Escalation Procedure</li>
+<li>Vendor Risk Assessment</li>
+<li>Data Retention Schedule</li>
+</ul>
+</div>
+
+<div class="wf-box ctl">
+<h4>Cybersecurity Controls</h4>
+<ul>
+<li>Encryption</li>
+<li>Access Control</li>
+<li>Audit Logging</li>
+<li>Security Monitoring</li>
+<li>Third-Party Risk Assessment</li>
+</ul>
+</div>
 
 </div>
 
-
-<div id="phase5" class="phase-card">
-  
-  <div class="phase-front phase-red">
-
-    <h2>Phase 5</h2>
-
-    <h3>Sanctions Screening</h3>
-
-    <p>
-      Identifying prohibited, restricted, or high-risk relationships.
-    </p>
-
-    <h4>Data Collected</h4>
-
-    <ul>
-      <li>
-        <a href="{{ '/data/sanctions-watchlist-information/' | relative_url }}">
-          Sanctions & Watchlist Information
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/data/criminal-background-information/' | relative_url }}">
-          Criminal & Background Information
-        </a>
-      </li>
-    </ul>
-
-  </div>
-
-  <div class="phase-popup">
-
-  <div class="phase-popup-content">
-
-  <div>
-    <h4>Applicable Laws</h4>
-
-    <ul>
-      <li>
-        <a href="{{ '/laws/201-cmr-17/' | relative_url }}">
-          201 CMR 17.00
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/laws/mgl-c93h/' | relative_url }}">
-          M.G.L. c.93H
-        </a>
-      </li>
-
-      <li>
-         OFAC Sanctions Programs
-      </li>
-
-      <li>
-          Bank Secrecy Act (BSA)
-      </li>
-
-      <li>
-          Anti-Money Laundering (AML) Requirements
-      </li>
-
-      <li>
-          GDPR Article 5
-      </li>
-
-      <li>
-          GDPR Article 32
-      </li>
-    </ul>
-  </div>
-
-  <div>
-    <h4>Privacy & Security Risks</h4>
-
-    <ul>
-      <li>Unauthorized Disclosure</li>
-      <li>Unauthorized Access</li>
-      <li>Cross-Border Data Transfers</li>
-      <li>Excessive Retention</li>
-    </ul>
 </div>
 
-<div>
-    <h4>Governance Requirements</h4>
+<div id="phase6" class="wf-panel">
 
-    <ul>
-      <li>Continuous Monitoring Program</li>
-      <li>Escalation Procedure</li>
-      <li>Vendor Risk Assessment</li>
-      <li>Data Retention Schedule</li>
-    </ul>
+<div class="wf-head phase-gray">
+<h2>Phase 6</h2>
+<h3>Decision, Documentation &amp; Monitoring</h3>
+<p>Making a risk-based decision, retaining supporting evidence, and maintaining continuous monitoring of third-party risk.</p>
+<h4>Data Collected</h4>
+<ul>
+<li>All collected Due-Diligence information</li>
+</ul>
 </div>
 
-<div>
-    <h4>Cybersecurity Controls</h4>
+<div class="wf-body">
 
-    <ul>
-      <li>Encryption</li>
-      <li>Access Control</li>
-      <li>Audit Logging</li>
-      <li>Security Monitoring</li>
-      <li>Third-Party Risk Assessment</li>
-    </ul>
-    </div>
+<div class="wf-box laws">
+<h4>Applicable Laws</h4>
+<ul>
+<li><a href="{{ '/laws/201-cmr-17/' | relative_url }}">201 CMR 17.00</a></li>
+<li><a href="{{ '/laws/mgl-c93h/' | relative_url }}">M.G.L. c.93H</a></li>
+<li>GDPR Article 5</li>
+<li>GDPR Article 30</li>
+<li>GDPR Article 32</li>
+</ul>
+</div>
 
-    </div>
+<div class="wf-box risks">
+<h4>Privacy &amp; Security Risks</h4>
+<ul>
+<li>Excessive Retention</li>
+<li>Failure to Dispose of Data Securely</li>
+<li>Unauthorized Access</li>
+<li>Unauthorized Disclosure</li>
+<li>Incomplete Audit Trails</li>
+</ul>
+</div>
 
-  </div>
+<div class="wf-box gov">
+<h4>Governance Requirements</h4>
+<ul>
+<li>Written Information Security Program (WISP)</li>
+<li>Records of Processing Activities (ROPA)</li>
+<li>Data Retention Schedule</li>
+<li>Data Disposal Procedure</li>
+<li>Incident Response Plan</li>
+<li>Continuous Monitoring Program</li>
+</ul>
+</div>
+
+<div class="wf-box ctl">
+<h4>Cybersecurity Controls</h4>
+<ul>
+<li>Audit Logging</li>
+<li>Security Monitoring</li>
+<li>Secure Data Disposal</li>
+<li>Access Control</li>
+<li>Encryption</li>
+<li>Data-Loss Prevention (DLP)</li>
+</ul>
+</div>
 
 </div>
 
-
-<div id="phase6" class="phase-card">
-  
-  <div class="phase-front phase-gray">
-
-    <h2>Phase 6</h2>
-
-    <h3>Decision, Documentation & Monitoring</h3>
-
-    <p>
-      Making a risk-based decision, retaining supporting evidence, and maintaining continuous monitoring of third-party risk.
-    </p>
-
-    <h4>Data Collected</h4>
-
-    <ul>
-      <li>
-        All collected Due-Diligence information
-      </li>
-    </ul>
-
-  </div>
-
-  <div class="phase-popup">
-
-  <div class="phase-popup-content">
-
-  <div>
-    <h4>Applicable Laws</h4>
-
-    <ul>
-      <li>
-        <a href="{{ '/laws/201-cmr-17/' | relative_url }}">
-          201 CMR 17.00
-        </a>
-      </li>
-
-      <li>
-        <a href="{{ '/laws/mgl-c93h/' | relative_url }}">
-          M.G.L. c.93H
-        </a>
-      </li>
-
-      <li>
-         GDPR Article 5
-      </li>
-
-      <li>
-          GDPR Article 30
-      </li>
-
-      <li>
-          GDPR Article 32
-      </li>
-    </ul>
-  </div>
-
-  <div>
-    <h4>Privacy & Security Risks</h4>
-
-    <ul>
-      <li>Excessive Retention</li>
-      <li>Failure to Dispose of Data Securely</li>
-      <li>Unauthorized Access</li>
-      <li>Unauthorized Disclosure</li>
-      <li>Incomplete Audit Trails</li>
-    </ul>
 </div>
 
-<div>
-    <h4>Governance Requirements</h4>
-
-    <ul>
-      <li>Written Information Security Program (WISP)</li>
-      <li>Records of Processing Activities (ROPA)</li>
-      <li>Data Retention Schedule</li>
-      <li>Data Disposal Procedure</li>
-      <li>Incident Response Plan</li>
-      <li>Continuous Monitoring Program</li>
-    </ul>
 </div>
 
-<div>
-    <h4>Cybersecurity Controls</h4>
+<script>
 
-    <ul>
-      <li>Audit Logging</li>
-      <li>Security Monitoring</li>
-      <li>Secure Data Disposal</li>
-      <li>Access Control</li>
-      <li>Encryption</li>
-      <li>Data-Loss Prevention (DLP)</li>
-    </ul>
-    </div>
+var wfSteps = document.querySelectorAll('.wf-step');
+var wfPanels = document.querySelectorAll('.wf-panel');
 
-    </div>
+function hasPhase(id) {
 
-  </div>
+  var found = false;
 
-</div>
-</div>
+  wfPanels.forEach(function (p) {
+    if (p.id == id) {
+      found = true;
+    }
+  });
+
+  return found;
+}
+
+function scrollToSteps() {
+
+  document.querySelector('.wf-steps').scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function showPhase(id) {
+
+  if (!hasPhase(id)) {
+    id = 'phase1';
+  }
+
+  wfSteps.forEach(function (s) {
+    s.classList.toggle('active', s.dataset.id == id);
+    s.setAttribute('aria-pressed', s.dataset.id == id);
+  });
+
+  wfPanels.forEach(function (p) {
+    p.hidden = p.id != id;
+  });
+}
+
+wfSteps.forEach(function (s) {
+  s.addEventListener('click', function () {
+    showPhase(s.dataset.id);
+    history.replaceState(null, '', '#' + s.dataset.id);
+  });
+});
+
+wfPanels.forEach(function (panel, i) {
+
+  var nav = document.createElement('div');
+  nav.className = 'wf-nav';
+
+  if (i > 0) {
+
+    var prev = document.createElement('button');
+    prev.type = 'button';
+    prev.className = 'wf-nav-btn';
+    prev.textContent = '\u2190 ' + wfSteps[i - 1].querySelector('.wf-step-name').textContent;
+
+    prev.addEventListener('click', function () {
+      showPhase(wfPanels[i - 1].id);
+      history.replaceState(null, '', '#' + wfPanels[i - 1].id);
+      scrollToSteps();
+    });
+
+    nav.appendChild(prev);
+  }
+
+  if (i < wfPanels.length - 1) {
+
+    var next = document.createElement('button');
+    next.type = 'button';
+    next.className = 'wf-nav-btn wf-nav-next';
+    next.textContent = wfSteps[i + 1].querySelector('.wf-step-name').textContent + ' \u2192';
+
+    next.addEventListener('click', function () {
+      showPhase(wfPanels[i + 1].id);
+      history.replaceState(null, '', '#' + wfPanels[i + 1].id);
+      scrollToSteps();
+    });
+
+    nav.appendChild(next);
+  }
+
+  panel.appendChild(nav);
+});
+
+window.addEventListener('hashchange', function () {
+
+  var h = window.location.hash.slice(1);
+
+  if (hasPhase(h)) {
+    showPhase(h);
+    scrollToSteps();
+  }
+});
+
+var wfHash = window.location.hash.slice(1);
+
+showPhase(wfHash);
+
+if (hasPhase(wfHash)) {
+  setTimeout(scrollToSteps, 50);
+}
+
+</script>
