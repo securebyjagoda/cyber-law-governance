@@ -353,7 +353,7 @@ The process helps organizations identify, assess, and manage risks associated wi
 <h4>Applicable Laws</h4>
 <ul>
 <li><a href="{{ '/laws/201-cmr-17/' | relative_url }}">201 CMR 17.00</a></li>
-<li><a href="{{ '/laws/mgl-c93h/' | relative_url }}">M.G.L. c.93H</a></li>
+<li><a href="{{ '/laws/mgl-c93h/' | relative_url }}">M.G.L. c. 93H</a></li>
 <li>GDPR Article 5</li>
 <li>GDPR Article 30</li>
 <li>GDPR Article 32</li>

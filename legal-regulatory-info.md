@@ -42,7 +42,7 @@ This information helps determine:
 
 ---
 
-## Governance Approach
+## Governance Considerations
 
 Organizations should:
 

@@ -11,27 +11,26 @@ Corporate Information includes information used to establish the legitimacy, own
 
 It forms the foundation of most due diligence investigations.
 
----
-
 ## Common Examples
 
-- Corporate Registration Records
-- Company History
-- Leadership Information
-- Shareholder Information
-- Beneficial Ownership Records
-- Organizational Structure
-- Capital Asset Documentation
-- Business Continuity Plans
+<div class="data-tags">
 
----
+<span>Corporate Registration Records</span>
+<span>Company History</span>
+<span>Leadership Information</span>
+<span>Shareholder Information</span>
+<span>Beneficial Ownership Records</span>
+<span>Organizational Structure</span>
+<span>Capital Asset Documentation</span>
+<span>Business Continuity Plans</span>
+
+</div>
 
 ## Sensitivity Classification
 
 **Sensitivity Level:** Internal
 
 Corporate records, ownership information, organizational structures, and business registration documents are not highly sensitive but are not necessarily public.
----
 
 ## Significance
 
@@ -42,9 +41,7 @@ Corporate information is used to determine:
 - Whether ownership structures present risk
 - Whether the organization can meet contractual obligations
 
----
-
-## Governance Approach
+## Governance Considerations
 
 Organizations should:
 
@@ -52,8 +49,6 @@ Organizations should:
 - Maintain documentation supporting verification decisions
 - Periodically review ownership and leadership information
 - Retain records according to established schedules
-
----
 
 ## Recommended Security Controls
 
@@ -72,12 +67,8 @@ Organizations should:
 - Audit Logging
 - Security Monitoring
 
----
-
 ## Related Workflow Phases
 
 - Pre-Screening
 - Verification
 - Financial Checks
-
----

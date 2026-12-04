@@ -52,7 +52,7 @@ Identity information may qualify as:
 
 ---
 
-## Governance Approach
+## Governance Considerations
 
 Organizations should:
 

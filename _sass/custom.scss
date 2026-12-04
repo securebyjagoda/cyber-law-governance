@@ -3102,15 +3102,45 @@ html.lp-lock {
 
   border-bottom: 1px solid #3a3f4b;
 
-  margin-top: 1.75rem;
+  margin-top: 1.25rem;
 
-  padding-bottom: .35rem;
+  margin-bottom: 0.75rem;
+
+  padding-bottom: 0;
 
 }
 
 .page__content h3 {
 
   font-size: 1.1rem;
+
+}
+
+.data-tags {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: .5rem;
+
+  margin: .75rem 0 1rem;
+
+}
+
+.data-tags span {
+
+  padding: .3rem .8rem;
+
+  background: #252a34;
+
+  border: 1px solid #3a3f4b;
+
+  border-radius: 999px;
+
+  font-size: .82rem;
+
+  color: #d1d5db;
 
 }
 

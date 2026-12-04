@@ -42,7 +42,7 @@ Screening helps organizations:
 
 ---
 
-## Governance Approach
+## Governance Considerations
 
 Organizations should:
 

@@ -63,7 +63,7 @@ Organizations should ensure:
 
 ---
 
-## Governance Approach
+## Governance Considerations
 
 - Maintain a Written Information Security Program (WISP)
 - Establish a Data Retention Schedule

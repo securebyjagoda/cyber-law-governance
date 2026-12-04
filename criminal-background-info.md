@@ -56,7 +56,7 @@ Organizations should ensure:
 
 ---
 
-## Governance Approach
+## Governance Considerations
 
 - Conduct a DPIA when appropriate
 - Document lawful basis for processing
