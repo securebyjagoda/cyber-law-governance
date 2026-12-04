@@ -73,7 +73,6 @@
   protect: "Confirm the information is necessary and accurate, include human review in decisions, document retention, and restrict access."
   laws:
     - name: "FCRA"
-      url: /laws/fcra/
     - name: "GDPR"
       url: /laws/gdpr/
     - name: "201 CMR 17.00"
@@ -97,7 +96,6 @@
     - name: "GLBA"
       url: /laws/glba/
     - name: "FCRA"
-      url: /laws/fcra/
     - name: "201 CMR 17.00"
       url: /laws/201-cmr-17/
     - name: "M.G.L. c.93H"
@@ -119,7 +117,6 @@
   protect: "Follow escalation procedures, document screening decisions, monitor continuously."
   laws:
     - name: "OFAC Sanctions Programs"
-      url: /laws/ofac/
     - name: "BSA / AML"
     - name: "201 CMR 17.00"
       url: /laws/201-cmr-17/
