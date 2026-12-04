@@ -63,7 +63,7 @@
   name: "Access Control"
   short: "Access Control"
   lane: "Protect"
-  tagline: "Limits who can see or change data."
+  tagline: "Controls who can access data and what they can do with it."
   objectives: [confidentiality, integrity, availability]
   triad: [232, 288]
   label: left
@@ -88,7 +88,7 @@
       url: /laws/gdpr/#art-32
       ref: "Art. 5(1)(f), Art. 25, Art. 32"
       kind: supports
-      note: "Confidentiality, data protection by design and by default, and security of processing all point toward need-to-know access."
+      note: "Supports restricting access to personal data to authorized individuals with a legitimate business need."
   governance: "Access should follow need-to-know and job roles, with a named owner who approves requests and reviews privileged accounts on a regular schedule. Access should be removed promptly when people change roles or leave, and the reviews should be kept as evidence."
   csf: "PR.AA (Identity Management, Authentication, and Access Control)"
   nist80053: "AC family"
@@ -118,7 +118,7 @@
   name: "Authentication"
   short: "Authentication"
   lane: "Protect"
-  tagline: "Confirms who a user is."
+  tagline: "Verifies the identity of a user, device, or system."
   objectives: [confidentiality, integrity]
   triad: [180, 215]
   label: left
@@ -144,7 +144,7 @@
       ref: "Art. 32"
       kind: supports
       note: "Appropriate security measures include controlling who can access personal data."
-  governance: "The organization should set a written rule for which systems require multi-factor authentication and who may approve an exception. Accounts should be verified when created and disabled promptly when someone leaves."
+  governance: "Organizations should maintain documented authentication standards that define approved authentication methods, multi-factor authentication requirements, exception management, and periodic review procedures."
   csf: "PR.AA (Identity Management, Authentication, and Access Control)"
   nist80053: "IA family"
   cis: "Control 6"
@@ -170,7 +170,7 @@
   name: "Data Loss Prevention (DLP)"
   short: "DLP"
   lane: "Protect"
-  tagline: "Stops sensitive data from leaving."
+  tagline: "Protects sensitive data from theft, loss, and misuse."
   objectives: [confidentiality]
   triad: [280, 116]
   label: right
@@ -189,25 +189,20 @@
       url: /laws/201-cmr-17/
       ref: "17.04(4)"
       kind: supports
-      note: "Requires reasonable monitoring for unauthorized use of or access to personal information. DLP is one way to do that, and no rule in this library requires it by name."
+      note: "Requires reasonable monitoring for unauthorized use of or access to personal information."
     - key: glba
       name: "GLBA Safeguards Rule"
       url: /laws/glba/
       ref: "16 CFR 314.4(c)(8)"
       kind: supports
       note: "Requires monitoring the activity of authorized users to detect unauthorized access, which DLP can support."
-  governance: "The organization should decide which data types DLP protects, where it applies (email, uploads, removable media), and who reviews and resolves its alerts. Because DLP can block legitimate work, exceptions and rule changes should be approved and documented."
+  governance: "The organization should decide which data types DLP protects, where it applies, and who reviews and resolves its alerts. Because DLP can block legitimate work, exceptions and rule changes should be approved and documented."
   csf: "PR.DS (Data Security)"
   nist80053: "AC-4, SC-7"
   cis: "Control 3"
   iso: "8.12"
   soc2: "Confidentiality"
   references:
-    - name: "Data Loss Prevention (Liu and Kuhn, IEEE IT Professional, 2010)"
-      publisher: "NIST-authored article"
-      detail: "Background reading, not a standard"
-      checked: "Nov 2026"
-      url: "https://csrc.nist.gov/pubs/journal/2010/03/data-loss-prevention/final"
     - name: "Glossary: data loss prevention"
       publisher: "NIST CSRC"
       detail: "Definition from CNSSI 4009"
@@ -238,15 +233,8 @@
       note: "Requires procedures for securely disposing of customer information no later than two years after it was last used, unless it is needed for business, required by law, or targeted disposal is not feasible."
     - key: fcra
       name: "FCRA Disposal Rule"
-      url: /laws/fcra/
-      ref: "16 CFR Part 682"
       kind: named
       note: "Requires reasonable measures to prevent unauthorized access when disposing of consumer report information."
-    - key: other
-      name: "M.G.L. c.93I"
-      ref: "Disposal of records"
-      kind: named
-      note: "Massachusetts law on destroying paper and electronic records that contain personal information."
     - key: gdpr
       name: "GDPR"
       url: /laws/gdpr/#art-5
@@ -275,7 +263,7 @@
   name: "Audit Logging"
   short: "Audit Logging"
   lane: "Monitor"
-  tagline: "Records who did what, and when."
+  tagline: "Chronological record of system activities."
   objectives: [integrity]
   marker: "Accountability"
   triad: [140, 347]
@@ -336,13 +324,13 @@
   name: "Security Monitoring"
   short: "Security Monitoring"
   lane: "Monitor"
-  tagline: "Watches for problems as they happen."
+  tagline: "Continuous analysis of system activity."
   objectives: [confidentiality, integrity, availability]
   marker: "Detection"
   triad: [328, 288]
   label: right
   protects: all
-  protects_label: "Watches over"
+  protects_label: "Protects"
   purpose: "Maintains ongoing awareness of information security, vulnerabilities, and threats, using automated procedures where possible, to support risk decisions. It lets an organization notice unusual activity early enough to respond."
   phases: [3, 4, 5, 6]
   laws:
@@ -370,7 +358,7 @@
       ref: "§3"
       kind: supports
       note: "Notice is due as soon as practicable after a breach is known, which requires detecting it."
-  governance: "Someone should own the monitoring tools, decide which alerts matter, and make sure alerts are actually reviewed and acted on. Because many organizations rely on a vendor for this, the responsibilities should be written down, along with the point at which an alert becomes an incident."
+  governance: "Monitoring processes should define ownership, alert review responsibilities, escalation criteria, and the point at which a security event becomes an incident."
   csf: "DE.CM (Continuous Monitoring)"
   nist80053: "SI-4, CA-7"
   cis: "Control 13"
@@ -400,13 +388,12 @@
   name: "Third-Party Risk Assessment"
   short: "Risk Assessment"
   lane: "Govern"
-  tagline: "Checks the vendors that hold your data."
+  tagline: "Assesses the risks associated with third-party relationships."
   objectives: [confidentiality, integrity, availability]
-  marker: "Program-level"
   triad: [280, 248]
   label: right
   protects: all
-  purpose: "Assesses the risks of outsourcing processes to third-party vendors, since vendors with access to sensitive information widen the organization's exposure to cyberattacks. Assessing and managing those risks strengthens security and supports regulatory compliance."
+  purpose: "Assesses the risks of outsourcing processes to third-party vendors, since vendors with access to sensitive information increase the organization's exposure to cyberattacks. Assessing and managing those risks strengthens security and supports regulatory compliance."
   phases: [5]
   laws:
     - key: cmr17
@@ -434,11 +421,11 @@
       kind: supports
       note: "Transfers of personal data to a vendor outside the EU need an adequacy decision or other safeguards."
     - key: mglc93h
-      name: "M.G.L. c.93H"
+      name: "M.G.L. c. 93H"
       url: /laws/mgl-c93h/
       ref: "§3(a)"
       kind: named
-      note: "A vendor that maintains or stores personal information it does not own must notify the owner or licensor of a breach as soon as practicable."
+      note: "Vendors that maintain or store personal information on behalf of another organization must notify the information owner of a breach as soon as practicable."
   governance: "Vendors should be assessed before they receive sensitive data and reviewed on a schedule, with contracts that require safeguards and prompt breach notice. The organization remains responsible for the data, so results and decisions should be documented and owned by a named person."
   csf: "GV.SC (Supply Chain Risk Management)"
   nist80053: "SR family"
@@ -449,7 +436,7 @@
     - name: "SP 800-161 Rev. 1: Cybersecurity Supply Chain Risk Management Practices"
       publisher: "NIST"
       detail: "Final, 2022"
-      url: "https://csrc.nist.gov/pubs/sp/800/161/r1/final"
+      url: "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final"
     - name: "SP 800-53 Rev. 5 browser: Supply Chain Risk Management (SR) family"
       publisher: "NIST"
       detail: "Reference tool"

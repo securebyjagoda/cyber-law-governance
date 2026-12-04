@@ -72,8 +72,6 @@ iso27001:
       text: "Lists the necessary controls, the justification for including each one, its implementation status, and the justification for excluding any Annex A control."
     - title: "How controls are chosen"
       text: "Organizations usually run a risk assessment and check it against Annex A. Decisions come from the risk treatment plan, legal and regulatory requirements (privacy laws, breach notification, industry rules), contractual requirements (such as encryption, breach notification, and retention and deletion terms), and the expectations of interested parties such as customers, regulators, investors, and employees."
-    - title: "Certification"
-      text: "An independent certification body audits the organization in two stages. The certificate is valid for three years, with surveillance audits in between."
   items:
     - id: organizational
       name: "Organizational"
