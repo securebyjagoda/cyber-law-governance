@@ -9,27 +9,22 @@ classes: wide
 
 Legal & Regulatory Information consists of records used to evaluate compliance, legal obligations, contractual relationships, and regulatory history.
 
----
-
 ## Common Examples
-
-- Contracts
-- Partnership Agreements
-- License Agreements
-- Regulatory Filings
-- Government Audits
-- Tax Filings
-- Compliance Documentation
-
----
+<div class="data-tags">
+<span>Contracts</span>
+<span>Partnership Agreements</span>
+<span>License Agreements</span>
+<span>Regulatory Filings</span>
+<span>Government Audits</span>
+<span>Tax Filings</span>
+<span>Compliance Documentation</span>
+</div>
 
 ## Sensitivity Classification
 
 **Sensitivity Level:** High
 
 Legal documents, compliance reports, and litigation records can create business or legal risks if improperly handled and disclosed.
-
----
 
 ## Significance
 
@@ -40,8 +35,6 @@ This information helps determine:
 - Regulatory exposure
 - Contractual obligations
 
----
-
 ## Governance Considerations
 
 Organizations should:
@@ -51,30 +44,27 @@ Organizations should:
 - Document legal review procedures
 - Preserve audit trails
 
----
-
 ## Recommended Security Controls
 
 ### Data Protection
-
-- Encryption
-- Access Control
+<div class="data-tags">
+<span>Encryption</span>
+<span>Access Control</span>
+</div>
 
 ### Monitoring
-
-- Audit Logging
-- Security Monitoring
+<div class="data-tags">
+<span>Audit Logging</span>
+<span>Security Monitoring</span>
+</div>
 
 ### Governance
-
-- Records Management Program
-- Vendor Risk Assessment
-
----
+<div class="data-tags">
+<span>Records Management Program</span>
+<span>Vendor Risk Assessment</span>
+</div>
 
 ## Related Workflow Phases
 
 - Verification
 - Criminal & Legal Checks
-
----

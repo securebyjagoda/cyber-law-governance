@@ -11,21 +11,18 @@ Financial Information consists of data used to evaluate an organization's financ
 
 Organizations rely on financial information to assess financial risk, business viability, fraud exposure, and long-term operational sustainability.
 
----
-
 ## Common Examples
-
-- Audited Financial Statements
-- Balance Sheets
-- Revenue, Profit, and Margin Information
-- Credit Reports
-- Bankruptcy Records
-- Financial Liabilities
-- Funding History
-- Cash Flow Reports
-- Fraud Indicators
-
----
+<div class="data-tags">
+<span>Audited Financial Statements</span>
+<span>Balance Sheets</span>
+<span>Revenue, Profit, and Margin Information</span>
+<span>Credit Reports</span>
+<span>Bankruptcy Records</span>
+<span>Financial Liabilities</span>
+<span>Funding History</span>
+<span>Cash Flow Reports</span>
+<span>Fraud Indicators</span>
+</div>
 
 ## Sensitivity Classification
 
@@ -34,8 +31,6 @@ Organizations rely on financial information to assess financial risk, business v
 Financial information often contains confidential business information and potentially nonpublic personal financial information protected by federal and state regulations.
 
 Improper handling may result in legal and privacy implications.
-
----
 
 ## Significance
 
@@ -46,8 +41,6 @@ Organizations use this information to:
 - Identify fraud indicators
 - Determine contractual and investment risk
 - Support risk-based decision-making
-
----
 
 ## Special Considerations
 
@@ -61,8 +54,6 @@ Organizations should ensure:
 - Retention periods are documented
 - Disclosure is appropriately controlled
 
----
-
 ## Governance Considerations
 
 - Maintain a Written Information Security Program (WISP)
@@ -71,32 +62,29 @@ Organizations should ensure:
 - Maintain Records of Processing Activities (ROPA)
 - Document business justification for collection and use
 
----
-
 ## Recommended Security Controls
 
 ### Data Protection
-
-- Encryption
-- Access Control
+<div class="data-tags">
+<span>Encryption</span>
+<span>Access Control</span>
+</div>
 
 ### Governance
-
-- Data Retention Schedule
-- Vendor Risk Assessment
-- Records of Processing Activities (ROPA)
+<div class="data-tags">
+<span>Data Retention Schedule</span>
+<span>Vendor Risk Assessment</span>
+<span>Records of Processing Activities (ROPA)</span>
+</div>
 
 ### Monitoring
-
-- Audit Logging
-- Security Monitoring
-
----
+<div class="data-tags">
+<span>Audit Logging</span>
+<span>Security Monitoring</span>
+</div>
 
 ## Related Workflow Phases
 
 - Verification
 - Financial Checks
 - Decision, Documentation & Monitoring
-
----

@@ -11,22 +11,19 @@ Identity & Personal Information refers to information that can identify, relate 
 
 This category often contains the most heavily regulated information collected during due diligence and background check processes due to its potential impact on privacy, identity theft, and fraud.
 
----
-
 ## Common Examples
-
-- Full Name
-- Date of Birth
-- Residential Address
-- Email Address
-- Phone Number
-- Social Security Number (SSN)
-- Driver's License Number
-- Passport Information
-- State-Issued Identification
-- Beneficial Ownership Information
-
----
+<div class="data-tags">
+<span>Full Name</span>
+<span>Date of Birth</span>
+<span>Residential Address</span>
+<span>Email Address</span>
+<span>Phone Number</span>
+<span>Social Security Number (SSN)</span>
+<span>Driver's License Number</span>
+<span>Passport Information</span>
+<span>State-Issued Identification</span>
+<span>Beneficial Ownership Information</span>
+</div>
 
 ## Sensitivity Classification
 
@@ -40,8 +37,6 @@ Identity information is frequently targeted by attackers because it can be used 
 - Fraudulent Transactions
 - Unauthorized Access
 
----
-
 ## Key Regulatory Considerations
 
 Identity information may qualify as:
@@ -49,8 +44,6 @@ Identity information may qualify as:
 - Personal Information under 201 CMR 17.00
 - Personal Data under GDPR
 - Consumer Information under various state and federal regulations
-
----
 
 ## Governance Considerations
 
@@ -62,32 +55,29 @@ Organizations should:
 - Restrict access to authorized personnel
 - Include identity information within the WISP
 
----
-
 ## Recommended Security Controls
 
 ### Data Protection
-
-- Encryption
-- Secure Storage
-- Secure Disposal
+<div class="data-tags">
+<span>Encryption</span>
+<span>Secure Storage</span>
+<span>Secure Disposal</span>
+</div>
 
 ### Access Management
-
-- Authentication
-- Access Control
-- Privileged Access Reviews
+<div class="data-tags">
+<span>Authentication</span>
+<span>Access Control</span>
+<span>Privileged Access Reviews</span>
+</div>
 
 ### Monitoring
-
-- Audit Logging
-- Security Monitoring
-
----
+<div class="data-tags">
+<span>Audit Logging</span>
+<span>Security Monitoring</span>
+</div>
 
 ## Related Workflow Phases
 
 - Pre-Screening
 - Verification
-
----

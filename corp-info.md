@@ -53,19 +53,22 @@ Organizations should:
 ## Recommended Security Controls
 
 ### Data Protection
-
-- Access Control
-- Encryption
+<div class="data-tags">
+<span>Access Control</span>
+<span>Encryption</span>
+</div>
 
 ### Governance
-
-- Vendor Risk Assessment
-- Data Classification Policy
+<div class="data-tags">
+<span>Vendor Risk Assessment</span>
+<span>Data Classification Policy</span>
+</div>
 
 ### Monitoring
-
-- Audit Logging
-- Security Monitoring
+<div class="data-tags">
+<span>Audit Logging</span>
+<span>Security Monitoring</span>
+</div>
 
 ## Related Workflow Phases
 
