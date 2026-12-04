@@ -4,11 +4,12 @@ permalink: /security-controls/
 layout: single
 classes: wide
 ---
-
-<p class="ctl-kicker">Protect. Monitor. Govern.</p>
-
-A reference library of the cybersecurity controls used throughout the third-party due diligence process. Learn about specific controls, how they protect the CIA triad, their applicability and official frameworks.
-
+<p>
+Security controls are safeguards designed to protect information and systems throughout their lifecycle. Their implementation is essential to maintaining the confidentiality, integrity, and availability of information.
+</p>
+<p>
+Laws, regulations, and industry frameworks require organizations to implement appropriate controls to protect sensitive information, manage cybersecurity risk, and support compliance throughout the third-party due diligence process.
+</p>
 {% assign phase_names = "Pre-Screening,Verification,Criminal & Legal,Financial,Sanctions,Monitoring" | split: "," %}
 {% assign lanes = "Protect,Monitor,Govern" | split: "," %}
 {% assign fws = "soc2,iso27001" | split: "," %}
@@ -39,8 +40,6 @@ A reference library of the cybersecurity controls used throughout the third-part
 <text x="480" y="418" text-anchor="middle" class="ctl-corner-name">Availability</text>
 </g>
 </svg>
-
-<p class="ctl-caption">Near a corner, a control mainly serves one objective. On an edge, it serves two. In the middle, it serves all three. Click a corner to highlight the controls that serve it.</p>
 
 <div class="ctl-legend">
 <span class="lane-protect">Protect</span>
@@ -99,7 +98,7 @@ A reference library of the cybersecurity controls used throughout the third-part
 </div>
 
 <div class="ctl-block">
-<h4>Required or supported by</h4>
+<h4>Required by</h4>
 <ul class="ctl-laws">
 {% for l in c.laws %}<li>
 <div class="ctl-law-top"><span class="ctl-law-name">{% if l.url %}<a href="{{ l.url | relative_url }}">{{ l.name }}</a>{% else %}{{ l.name }}{% endif %}</span><span class="ctl-ref">{{ l.ref }}</span></div>
@@ -115,7 +114,7 @@ A reference library of the cybersecurity controls used throughout the third-part
 </div>
 
 <div class="ctl-block ctl-refs">
-<h4>Authoritative references</h4>
+<h4>References</h4>
 <ul>
 {% for r in c.references %}<li><a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.name }}</a><small>{{ r.publisher }}{% if r.detail %} &middot; {{ r.detail }}{% endif %}{% if r.checked %} &middot; Checked {{ r.checked }}{% endif %}</small></li>
 {% endfor %}
@@ -129,9 +128,9 @@ A reference library of the cybersecurity controls used throughout the third-part
 
 <section class="asr" id="assurance">
 
-<h2 class="asr-title">How vendors prove their controls: SOC 2 and ISO 27001</h2>
+<h2 class="asr-title">Security Assurance: SOC 2 and ISO 27001</h2>
 
-<p class="asr-intro">In due diligence, a vendor saying that it uses encryption is not enough. Two frameworks are requested most often: SOC 2, an independent auditor's report, and ISO 27001, a certified management system. Select a framework, then a criterion or theme, to see which controls from this page it covers.</p>
+<p class="asr-intro">A very important part of third-party due diligence is the independent verification that appropriate security controls and governance procedures are implemented and maintained. SOC 2 and ISO 27001 are among the most widely recognized information security assurance frameworks, helping organizations demonstrate their commitment to protecting customer information, managing cybersecurity risk, and maintaining effective security practices.</p>
 
 <div class="asr-tabs">
 <button type="button" class="asr-tab active" data-tab="soc2">SOC 2</button>
@@ -142,9 +141,9 @@ A reference library of the cybersecurity controls used throughout the third-part
 <div class="asr-panel" id="asr-{{ fw }}"{% unless forloop.first %} hidden{% endunless %}>
 
 <div class="asr-grid">
-<div class="asr-box"><h4>What it is</h4><p>{{ f.what }}</p></div>
-<div class="asr-box"><h4>Who it applies to</h4><p>{{ f.applies }}</p></div>
-<div class="asr-box"><h4>What it shows</h4><p>{{ f.shows }}</p></div>
+<div class="asr-box"><h4>Purpose</h4><p>{{ f.purpose }}</p></div>
+<div class="asr-box"><h4>Recommended For</h4><p>{{ f.applies }}</p></div>
+<div class="asr-box"><h4>Value</h4><p>{{ f.value }}</p></div>
 </div>
 
 <div class="asr-grid">
@@ -170,28 +169,10 @@ A reference library of the cybersecurity controls used throughout the third-part
 </div>
 {% endfor %}
 
-<div class="asr-grid">
-<div class="asr-box"><h4>Why it matters in due diligence</h4><p>{{ f.why }}</p></div>
-<div class="asr-box"><h4>What to check</h4>
-<ul>
-{% for ck in f.check %}<li>{{ ck }}</li>
-{% endfor %}
-</ul>
-</div>
-<div class="asr-box"><h4>Official sources</h4>
-<ul>
-{% for r in f.references %}<li><a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.name }}</a><small>{{ r.publisher }}{% if r.detail %} &middot; {{ r.detail }}{% endif %}</small></li>
-{% endfor %}
-</ul>
-</div>
-</div>
-
 </div>
 {% endfor %}
 
 </section>
-
-<p class="ctl-note">This page is an educational mapping for this project, not legal advice. Reference links point to government and standards bodies. CIS, ISO, and SOC 2 identifiers are shown only as cross-references, and some rules apply only to certain organizations, so check the current text of each provision before relying on it.</p>
 
 <script>
 

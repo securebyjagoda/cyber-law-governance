@@ -21,7 +21,7 @@
       url: /laws/glba/
       ref: "16 CFR 314.4(c)(3)"
       kind: named
-      note: "Requires encrypting customer information in transit over external networks and at rest, with approved alternative controls if encryption is infeasible."
+      note: "Requires organizations to protect customer information through encryption in transit and at rest, or through approved alternative safeguards where encryption cannot reasonably be implemented."
     - key: gdpr
       name: "GDPR"
       url: /laws/gdpr/#art-32
@@ -34,7 +34,7 @@
       ref: "§1 (breach definition)"
       kind: supports
       note: "Encrypted data is generally outside the definition of a breach unless the key was also compromised."
-  governance: "Most encryption today is built into devices and vendor services, so the organization's job is to confirm it is turned on wherever sensitive data is kept, and to record that. It should also document whether vendor-managed keys are acceptable and approve any exception in writing."
+  governance: "MIn many environments, encryption is provided through existing devices and third-party services. Organizations are responsible for verifying that encryption is enabled where sensitive information is stored, documenting key management decisions, and approving any exceptions through a formal process."
   csf: "PR.DS (Data Security)"
   nist80053: "SC-8, SC-12, SC-13, SC-28"
   cis: "Control 3"

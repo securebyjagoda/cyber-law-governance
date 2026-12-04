@@ -1,13 +1,13 @@
 soc2:
   name: "SOC 2"
   items_title: "The five Trust Services Criteria"
-  what: "An auditing framework that assesses an organization's security controls and how it handles data availability, processing integrity, confidentiality, and privacy. It is an audit report, not a certificate."
+  purpose: "An independent audit framework that evaluates an organization's security controls and its management of security, availability, processing integrity, confidentiality, and privacy. SOC 2 reports provide assurance that appropriate safeguards are in place, helping organizations demonstrate cybersecurity maturity and build trust during vendor due diligence."
   applies: "Organizations that provide services such as cloud computing, data storage, SaaS, and IaaS, and that store, process, or transmit sensitive data on behalf of their clients."
-  shows: "The report is issued by an independent auditor and demonstrates the organization's cybersecurity. It builds trust and shows commitment to high standards for security controls, which makes it crucial for vendor credibility, especially in due diligence."
+  value: "The report is issued by an independent auditor and demonstrates the organization's cybersecurity. It builds trust and shows commitment to high standards for security controls, which makes it crucial for vendor credibility, especially in due diligence."
   facts:
-    - title: "Type 1"
+    - title: "SOC 2 Type 1"
       text: "A point-in-time evaluation. The report covers the design of the organization's security program and policies."
-    - title: "Type 2"
+    - title: "SOC 2 Type 2"
       text: "An evaluation over a period of time. The report covers how the program was carried out, so it says more about the ongoing state of security and the organization's commitment to it."
   items:
     - id: security
@@ -22,7 +22,6 @@ soc2:
       summary: "The uptime of services. Controls include plans for maximizing uptime and for restoring availability after an outage."
       examples: "System monitoring, backup and recovery, and business continuity and disaster recovery."
       controls: [security-monitoring]
-      gap: "This library has no backup and recovery or business continuity control yet, so only monitoring maps here."
     - id: confidentiality
       name: "Confidentiality"
       tag: "Optional"
@@ -32,7 +31,7 @@ soc2:
     - id: processing-integrity
       name: "Processing Integrity"
       tag: "Optional"
-      summary: "Whether collected data is processed correctly, including how exceptions are handled."
+      summary: "Checks whether collected data is processed correctly, including how exceptions are handled."
       examples: "Data validation, authorization, and quality assurance."
       controls: []
       gap: "No control in this library maps here directly."
@@ -63,9 +62,9 @@ soc2:
 iso27001:
   name: "ISO/IEC 27001"
   items_title: "Annex A: 93 controls in four themes"
-  what: "The standard for information security management systems (ISMS). It defines the requirements an ISMS must meet and provides guidance for establishing, implementing, maintaining, and improving it."
+  purpose: "The standard for information security management systems (ISMS). It defines the requirements an ISMS must meet and provides guidance for establishing, implementing, maintaining, and improving it."
   applies: "Any organization, of any size or sector, that wants to manage information security risk in a structured way, including vendors that hold customer data."
-  shows: "Certification declares that an organization has systems to manage the security risks of the data it owns or handles, and that it follows recognized best security practices. It ensures the ISMS protects the confidentiality, integrity, and availability of information, which makes it very relevant in due diligence."
+  value: "Certification declares that an organization has systems to manage the security risks of the data it owns or handles, and that it follows recognized best security practices. It ensures the ISMS protects the confidentiality, integrity, and availability of information, which makes it very relevant in due diligence."
   facts:
     - title: "Mandatory clauses"
       text: "Clauses 4 to 10 contain the requirements: context of the organization, leadership, planning, support, operation, performance evaluation, and improvement."
