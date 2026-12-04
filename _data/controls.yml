@@ -183,7 +183,7 @@
       url: /laws/gdpr/#art-32
       ref: "Art. 5(1)(f), Art. 32"
       kind: supports
-      note: "Does not mention DLP, but requires protection against unauthorized disclosure and measures appropriate to the risk."
+      note: "Requires protection against unauthorized disclosure and measures appropriate to the risk."
     - key: cmr17
       name: "201 CMR 17.00"
       url: /laws/201-cmr-17/

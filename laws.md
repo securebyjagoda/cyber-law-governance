@@ -116,14 +116,6 @@ As organizations operate globally, cross-border data transfers are common in thi
 <iframe src="https://maphub.net/embed_h/BzfMY319p9TXHddF?panel=1&amp;panel_closed=1" title="Cross-border data transfer map: Berlin, the Atlantic crossing, Virginia, and Boston" loading="lazy" allowfullscreen></iframe>
 </div>
 
-<div class="map-links">
-<a href="{{ '/laws/gdpr/#art-44-46' | relative_url }}">GDPR Arts. 44-46</a>
-<a href="{{ '/laws/gdpr/#art-33' | relative_url }}">GDPR Art. 33</a>
-<a href="{{ '/laws/mgl-c93h/' | relative_url }}">M.G.L. c.93H</a>
-<a href="{{ '/security-controls/#third-party-risk-assessment' | relative_url }}">Third-Party Risk Assessment</a>
-<a href="{{ '/security-controls/#encryption' | relative_url }}">Encryption</a>
-</div>
-
 <p class="map-open"><a href="https://maphub.net/embed_h/BzfMY319p9TXHddF?panel=1" target="_blank" rel="noopener">Open the map full screen</a></p>
 
 ## Regulatory Reference Library
@@ -133,42 +125,42 @@ As organizations operate globally, cross-border data transfers are common in thi
 <a class="law-card j-eu" href="{{ '/laws/gdpr/' | relative_url }}" data-jurisdiction="eu" data-types="identity corporate legal financial criminal sanctions">
 <span class="law-badge">European Union</span>
 <h3>GDPR</h3>
-<p>Data protection and privacy requirements.</p>
+<p>European Union data privacy and security law</p>
 <div class="law-tags"><span>Identity</span><span>Financial</span><span>Criminal</span><span>Sanctions</span></div>
 </a>
 
 <a class="law-card j-massachusetts" href="{{ '/laws/201-cmr-17/' | relative_url }}" data-jurisdiction="massachusetts" data-types="identity corporate legal financial criminal sanctions">
 <span class="law-badge">Massachusetts</span>
 <h3>201 CMR 17.00</h3>
-<p>Massachusetts data security regulation.</p>
+<p>Massachusetts data privacy and security regulation</p>
 <div class="law-tags"><span>Identity</span><span>Financial</span><span>Criminal</span><span>Sanctions</span></div>
 </a>
 
 <a class="law-card j-massachusetts" href="{{ '/laws/mgl-c93h/' | relative_url }}" data-jurisdiction="massachusetts" data-types="identity corporate legal financial criminal sanctions">
 <span class="law-badge">Massachusetts</span>
-<h3>M.G.L. c.93H</h3>
-<p>Massachusetts personal information security law.</p>
+<h3>M.G.L. c. 93H</h3>
+<p>Massachusetts data breach notification</p>
 <div class="law-tags"><span>Identity</span><span>Financial</span><span>Criminal</span><span>Sanctions</span></div>
 </a>
 
 <a class="law-card j-us" href="{{ '/laws/glba/' | relative_url }}" data-jurisdiction="us" data-types="financial">
 <span class="law-badge">United States</span>
 <h3>GLBA</h3>
-<p>Financial information safeguards.</p>
+<p>U.S. federal law safeguarding financial information</p>
 <div class="law-tags"><span>Financial</span></div>
 </a>
 
-<a class="law-card j-us" href="{{ '/laws/fcra/' | relative_url }}" data-jurisdiction="us" data-types="criminal financial">
+<a class="law-card j-us" data-jurisdiction="us" data-types="criminal financial">
 <span class="law-badge">United States</span>
 <h3>FCRA</h3>
-<p>Consumer reporting requirements.</p>
+<p>U.S. federal law governing consumer reports and background checks</p>
 <div class="law-tags"><span>Criminal</span><span>Financial</span></div>
 </a>
 
-<a class="law-card j-us" href="{{ '/laws/ofac/' | relative_url }}" data-jurisdiction="us" data-types="sanctions">
+<a class="law-card j-us" data-jurisdiction="us" data-types="sanctions">
 <span class="law-badge">United States</span>
 <h3>OFAC</h3>
-<p>Sanctions compliance obligations.</p>
+<p>U.S. sanctions compliance obligations</p>
 <div class="law-tags"><span>Sanctions</span></div>
 </a>
 
