@@ -146,8 +146,18 @@ Laws, regulations, and industry frameworks require organizations to implement ap
 <div class="asr-box"><h4>Value</h4><p>{{ f.value }}</p></div>
 </div>
 
+{% if fw == "iso27001" %}
+<div class="asr-context">
+  Key ISO 27001 requirements, documents, and processes used to demonstrate how information security risks are identified, managed, and monitored.
+</div>
+{% endif %}
+
 <div class="asr-grid">
-{% for x in f.facts %}<div class="asr-box"><h4>{{ x.title }}</h4><p>{{ x.text }}</p></div>
+{% for x in f.facts %}
+<div class="asr-box">
+  <h4>{{ x.title }}</h4>
+  <p>{{ x.text }}</p>
+</div>
 {% endfor %}
 </div>
 
