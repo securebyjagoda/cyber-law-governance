@@ -2,6 +2,9 @@ main:
   - title: "Home"
     url: /
 
+  - title: ""
+    url: /
+
   - title: "Due Diligence"
     url: /workflow/
 

@@ -3319,10 +3319,3 @@ html.lp-lock {
   font-size: .9rem;
 
 }
-
-/* Keep only Home visible in masthead */
-
-.greedy-nav .visible-links li:not(:first-child) {
-  position: absolute !important;
-  left: -9999px !important;
-}
