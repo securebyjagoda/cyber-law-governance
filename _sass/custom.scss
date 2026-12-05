@@ -3319,3 +3319,9 @@ html.lp-lock {
   font-size: .9rem;
 
 }
+
+/* Only show Home in top navigation */
+
+.greedy-nav .visible-links li:not(:first-child) {
+  display: none !important;
+}
