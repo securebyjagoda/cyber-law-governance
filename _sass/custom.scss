@@ -3322,6 +3322,10 @@ html.lp-lock {
 
 /* Only show Home in top navigation */
 
-.greedy-nav .visible-links li:not(:first-child) {
+.greedy-nav .visible-links {
   display: none !important;
+}
+
+.greedy-nav .hidden-links {
+  display: block !important;
 }
