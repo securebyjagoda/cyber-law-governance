@@ -130,3 +130,8 @@ Effective compliance is supported by cybersecurity practices such as:
 - Forensic Investigation Capabilities
 
 These safeguards help reduce the likelihood of reportable breaches and provide evidence needed to support investigations when incidents occur.
+
+{% include law-page.html
+   accent="us"
+   keep="Overview,Significance,Scope"
+%}

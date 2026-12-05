@@ -1,7 +1,7 @@
 {% assign keep_default = "Overview,Significance,Scope,Official Resources,Official Law,Official Text" %}
 {% assign keep_list = include.keep | default: keep_default | split: "," %}
 {% assign accent = include.accent | default: "us" %}
-{% assign grid_title = include.title | default: "Explore the details" %}
+{% assign grid_title = include.title | default: "Details" %}
 <script>
 
 (function () {
@@ -85,7 +85,6 @@
 
         var hint = document.createElement('p');
         hint.className = 'lp-hint';
-        hint.textContent = 'Select a card to read the section.';
         root.insertBefore(hint, s.head);
 
         firstGrid = false;

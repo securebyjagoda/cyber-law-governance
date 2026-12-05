@@ -152,3 +152,8 @@ Common controls include:
 - Third-Party Risk Management
 
 These controls help reduce the likelihood of unauthorized access, disclosure, alteration, or loss of protected financial information.
+
+{% include law-page.html
+   accent="us"
+   keep="Overview,Significance,Scope"
+%}
