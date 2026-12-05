@@ -3320,12 +3320,9 @@ html.lp-lock {
 
 }
 
-/* Only show Home in top navigation */
+/* Keep only Home visible in masthead */
 
-.greedy-nav .visible-links {
-  display: none !important;
-}
-
-.greedy-nav .hidden-links {
-  display: block !important;
+.greedy-nav .visible-links li:not(:first-child) {
+  position: absolute !important;
+  left: -9999px !important;
 }
