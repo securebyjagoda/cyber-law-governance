@@ -128,9 +128,11 @@ Laws, regulations, and industry frameworks require organizations to implement ap
 
 <section class="asr" id="assurance">
 
-<h2 class="asr-title">Security Assurance: SOC 2 and ISO 27001</h2>
+<details class="asr-title">
+  <summary>Security Assurance: SOC 2 and ISO 27001</summary>
 
 <p class="asr-intro">A very important part of third-party due diligence is the independent verification that appropriate security controls and governance procedures are implemented and maintained. SOC 2 and ISO 27001 are among the most widely recognized information security assurance frameworks, helping organizations demonstrate their commitment to protecting customer information, managing cybersecurity risk, and maintaining effective security practices.</p>
+</details>
 
 <div class="asr-tabs">
 <button type="button" class="asr-tab active" data-tab="soc2">SOC 2</button>
