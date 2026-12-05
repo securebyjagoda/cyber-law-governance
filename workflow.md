@@ -19,8 +19,6 @@ The process helps organizations identify, assess, and manage risks associated wi
 
 ## Typical Workflow
 
-<p class="wf-hint">Select a phase to see its data, laws, risks, governance requirements, and controls.</p>
-
 <div class="wf-steps">
 <button type="button" class="wf-step c-blue" data-id="phase1"><span class="wf-step-num">1</span><span class="wf-step-name">Pre-Screening</span></button>
 <button type="button" class="wf-step c-purple" data-id="phase2"><span class="wf-step-num">2</span><span class="wf-step-name">Verification</span></button>
