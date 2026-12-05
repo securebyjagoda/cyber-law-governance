@@ -11,8 +11,6 @@ The Gramm-Leach-Bliley Act (GLBA), also known as the Financial Services Moderniz
 
 Although GLBA is most commonly associated with banks and traditional financial institutions, it may also apply to organizations operating in the real estate sector when they engage in activities such as loan servicing, debt management, processing financial transactions, handling investor funds, or obtaining financial information during due diligence and background screening activities.
 
----
-
 ## Significance
 
 Financial information is often one of the most valuable and sensitive categories of information collected during due diligence.
@@ -22,8 +20,6 @@ Organizations may review financial statements, credit reports, liabilities, inve
 Because this information can reveal significant details about an individual's or organization's finances, unauthorized disclosure can lead to financial harm, fraud, identity theft, regulatory penalties, and reputational damage.
 
 GLBA establishes federal requirements governing both the use and protection of this information and therefore plays a significant role whenever financial due diligence activities occur.
-
----
 
 ## Scope
 
@@ -40,8 +36,6 @@ In the real estate industry, organizations may fall within the scope of GLBA whe
 
 The law applies to both the collection and protection of NPI obtained through such activities.
 
----
-
 ## Protected Information
 
 Examples of NPI commonly encountered during due diligence activities include:
@@ -56,8 +50,6 @@ Examples of NPI commonly encountered during due diligence activities include:
 - Consumer financial information
 
 When this information can be linked to an identifiable individual or customer, it falls within GLBA's scope and must be handled in accordance with the Privacy Rule and Safeguards Rule.
-
----
 
 ## Key Requirements
 
@@ -98,8 +90,6 @@ Examples include:
 - Penetration Testing
 - Data Retention Procedures
 
----
-
 ## Relationship to Due Diligence
 
 GLBA is most relevant during the Financial Checks phase of the due diligence process.
@@ -115,8 +105,6 @@ Organizations frequently collect and analyze financial information to determine:
 
 The law therefore directly influences the governance and security requirements associated with financial due diligence activities.
 
----
-
 ## Relationship to Other Laws
 
 GLBA works alongside several other laws commonly encountered during due diligence and background screening processes.
@@ -131,8 +119,6 @@ Similarly, organizations conducting background checks may also encounter obligat
 
 Together, these laws create a layered compliance structure governing financial information collected during due diligence.
 
----
-
 ## Governance Implications
 
 Organizations handling financial information as part of due diligence activities should maintain:
@@ -146,8 +132,6 @@ Organizations handling financial information as part of due diligence activities
 - Incident Response Plan
 
 These governance mechanisms support both GLBA compliance and broader information-security objectives.
-
----
 
 ## Cybersecurity Implications
 
@@ -168,12 +152,3 @@ Common controls include:
 - Third-Party Risk Management
 
 These controls help reduce the likelihood of unauthorized access, disclosure, alteration, or loss of protected financial information.
-
----
-
-## Official Resources
-
-### Official Law
-
-Gramm-Leach-Bliley Act (GLBA)
-{% include law-page.html accent="us" %}

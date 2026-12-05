@@ -10,8 +10,6 @@ classes: wide
 Massachusetts General Laws Chapter 93H is the Commonwealth's primary data breach notification law. It governs how organizations must respond when personal information belonging to Massachusetts residents is accessed, used, disclosed, or acquired without authorization.
 For organizations conducting third-party due diligence, background screening, and vendor assessments, M.G.L. c. 93H plays a critical role because the process often involves collecting and maintaining sensitive personal information that may be subject to breach notification obligations.
 
----
-
 ## Significance
 
 Due diligence processes routinely involve collecting identity information, financial information, background screening information, ownership records, and other sensitive data elements. If this information is compromised, organizations may be legally required to notify regulators and affected individuals.
@@ -20,8 +18,6 @@ Because due diligence data is often highly sensitive and centralized within scre
 
 M.G.L. c. 93H helps ensure that organizations respond appropriately to security incidents while providing transparency to affected individuals whose information may have been exposed.
 
----
-
 ## Scope
 
 MGL c. 93H applies to any person, business, organization, or entity that owns, licenses, stores, maintains, or processes personal information relating to Massachusetts residents.
@@ -29,8 +25,6 @@ MGL c. 93H applies to any person, business, organization, or entity that owns, l
 Jurisdiction is based on the residency of the individual whose information is being processed, rather than the physical location of the organization handling the information.
 
 Organizations conducting due diligence activities may therefore fall within the scope of the law whenever they collect, store, or maintain personal information as part of vendor screening, contractor screening, investor due diligence, or related risk assessment activities.
-
----
 
 ## Protected Information
 
@@ -56,8 +50,6 @@ Recent updates have expanded the scope of protected information to include addit
 
 Many of these data elements can appear during due diligence and background screening activities, particularly during verification and financial review processes.
 
----
-
 ## Key Requirements
 
 The primary purpose of M.G.L. c. 93H is to establish breach notification obligations.
@@ -73,8 +65,6 @@ Notifications must contain information required by law and be provided without u
 Additionally, when a breach involves Social Security Numbers, organizations may be required to provide affected individuals with complimentary credit monitoring services for a specified period.
 
 The law therefore creates obligations not only to detect incidents, but also to document, investigate, communicate, and respond to them effectively.
-
----
 
 ## Relationship to Due Diligence
 
@@ -93,8 +83,6 @@ Because these activities often require organizations to centralize sensitive inf
 
 A breach involving due diligence records may trigger notification obligations even when the information was originally collected to satisfy legal, regulatory, or business requirements.
 
----
-
 ## Relationship to Other Laws
 
 M.G.L. c. 93H works closely with several other laws relevant to due diligence activities.
@@ -108,8 +96,6 @@ The law also intersects with:
 - FCRA, which governs consumer reports and background checks.
 - M.G.L. c. 214 § 1B, which establishes privacy rights and limits unreasonable interference with personal information.
 - GDPR, when organizations process information relating to individuals located within the European Union.
-
----
 
 ## Governance Implications
 
@@ -126,8 +112,6 @@ Examples include:
 - Breach Notification Procedures
 
 These governance practices help organizations prepare for security incidents and demonstrate compliance with regulatory obligations.
-
----
 
 ## Cybersecurity Implications
 
@@ -146,12 +130,3 @@ Effective compliance is supported by cybersecurity practices such as:
 - Forensic Investigation Capabilities
 
 These safeguards help reduce the likelihood of reportable breaches and provide evidence needed to support investigations when incidents occur.
-
----
-
-## Official Resources
-
-### Official Law
-
-Massachusetts General Laws Chapter 93H – Security Breaches
-{% include law-page.html accent="ma" %}

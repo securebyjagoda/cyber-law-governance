@@ -232,9 +232,11 @@ function refresh() {
     corner.classList.toggle('chosen', corner.dataset.obj == objective);
   });
 
-  profiles.forEach(function (profile) {
-    profile.hidden = profile.id != 'profile-' + current;
-  });
+ profiles.forEach(function (profile) {
+  profile.hidden = profile.id != 'profile-' + current;
+});
+
+window.location.hash = current;
 }
 
 function showControl(id, scroll) {
@@ -254,7 +256,11 @@ function showControl(id, scroll) {
 controls.forEach(function (c) {
   c.addEventListener('click', function () {
     showControl(c.dataset.id, true);
-    history.replaceState(null, '', '#' + c.dataset.id);
+    history.replaceState(
+  null,
+  '',
+  '{{ "/security-controls/" | relative_url }}#' + c.dataset.id
+);
   });
 });
 

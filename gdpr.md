@@ -11,8 +11,6 @@ The General Data Protection Regulation (Regulation (EU) 2016/679) is the primary
 
 For organizations conducting third-party due diligence, the GDPR affects how information is collected, verified, screened, stored, and shared throughout the due diligence process.
 
----
-
 ## Significance
 
 GDPR establishes broad requirements governing both the collection and protection of personal data.
@@ -28,8 +26,6 @@ For organizations conducting due diligence, the GDPR affects:
 
 The regulation therefore influences nearly every stage of the due diligence lifecycle.
 
----
-
 ## Scope
 
 The GDPR applies to:
@@ -39,8 +35,6 @@ The GDPR applies to:
 - Organizations that monitor the behavior of individuals located in the EU
 
 Its applicability depends primarily on the individuals whose data is being processed rather than solely on the organization's physical location.
-
----
 
 ## Protected Information
 
@@ -60,8 +54,6 @@ Examples include:
 
 This definition is substantially broader than the definition of personal information contained in Massachusetts 201 CMR 17.00.
 
----
-
 ## Key Requirements
 
 Organizations subject to the GDPR must:
@@ -76,8 +68,6 @@ Organizations subject to the GDPR must:
 - Manage third-party processors appropriately.
 - Implement safeguards for international data transfers.
 
----
-
 ## Relationship to Due Diligence
 
 The GDPR applies throughout the due diligence process, particularly during:
@@ -90,8 +80,6 @@ The GDPR applies throughout the due diligence process, particularly during:
 
 Activities involving criminal records, sanctions screening, third-party processors, and international data transfers often trigger additional requirements.
 
----
-
 ## Relationship to Other Laws
 
 Although similarities exist, compliance with U.S. requirements does not automatically satisfy all GDPR obligations. For international real estate due diligence, the relationship between U.S. and EU laws laws becomes most visible during common indsutry processes and activities.
@@ -99,7 +87,6 @@ Although similarities exist, compliance with U.S. requirements does not automati
 Comparison with the U.S. state laws:
 
 {% include gdpr-comparison.html %}
----
 
 ## Cybersecurity Implications
 
@@ -113,24 +100,10 @@ Many GDPR obligations rely upon cybersecurity controls such as:
 - Data Loss Prevention
 - Third-Party Risk Assessment
 
----
-
 ## Relevant Articles
 
 The GDPR articles that are most relevant to third-party due diligence, compared to U.S. legal requirements.
 
 {% include gdpr-articles.html %}
-
----
-
-## Enforcement
-
-...
-
----
-
-## Official Resources
-
-...
 
 	{% include law-page.html accent="eu" keep="Overview,Scope,Significance,Key Articles,Official Text" %}

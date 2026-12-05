@@ -68,16 +68,20 @@ The process helps organizations identify, assess, and manage risks associated wi
 <h4>Governance Requirements</h4>
 <ul>
 <li>WISP</li>
-<li>Vendor Risk Assessment</li>
+<li>
+<a href="{{ '/security-controls/#third-party-risk-assessment' | relative_url }}">
+Third-Party Risk Assessment
+</a>
+</li>
 </ul>
 </div>
 
 <div class="wf-box ctl">
 <h4>Cybersecurity Controls</h4>
 <ul>
-<li>Encryption</li>
-<li>Access Control</li>
-<li>Audit Logging</li>
+<li><a href="{{ '/security-controls/#encryption' | relative_url }}">Encryption</a></li>
+<li><a href="{{ '/security-controls/#access-control' | relative_url }}">Access Control</a></li>
+<li><a href="{{ '/security-controls/#audit-logging' | relative_url }}">Audit Logging</a></li>
 </ul>
 </div>
 
@@ -127,7 +131,11 @@ The process helps organizations identify, assess, and manage risks associated wi
 <h4>Governance Requirements</h4>
 <ul>
 <li>Lawful Basis Assessment</li>
-<li>Vendor Risk Assessment</li>
+<li>
+<a href="{{ '/security-controls/#third-party-risk-assessment' | relative_url }}">
+Third-Party Risk Assessment
+</a>
+</li>
 <li>Records of Processing Activities (ROPA)</li>
 <li>Data Retention Schedule</li>
 </ul>
@@ -136,10 +144,10 @@ The process helps organizations identify, assess, and manage risks associated wi
 <div class="wf-box ctl">
 <h4>Cybersecurity Controls</h4>
 <ul>
-<li>Authentication</li>
-<li>Access Control</li>
-<li>Encryption</li>
-<li>Audit Logging</li>
+<li><a href="{{ '/security-controls/#authentication' | relative_url }}">Authentication</a></li>
+<li><a href="{{ '/security-controls/#access-control' | relative_url }}">Access Control</a></li>
+<li><a href="{{ '/security-controls/#encryption' | relative_url }}">Encryption</a></li>
+<li><a href="{{ '/security-controls/#audit-logging' | relative_url }}">Audit Logging</a></li>
 </ul>
 </div>
 
@@ -199,11 +207,11 @@ The process helps organizations identify, assess, and manage risks associated wi
 <div class="wf-box ctl">
 <h4>Cybersecurity Controls</h4>
 <ul>
-<li>Encryption</li>
-<li>Access Control</li>
-<li>Security Monitoring</li>
-<li>Audit Logging</li>
-<li>Data Loss Prevention (DLP)</li>
+<li><a href="{{ '/security-controls/#encryption' | relative_url }}">Encryption</a></li>
+<li><a href="{{ '/security-controls/#access-control' | relative_url }}">Access Control</a></li>
+<li><a href="{{ '/security-controls/#security-monitoring' | relative_url }}">Security Monitoring</a></li>
+<li><a href="{{ '/security-controls/#audit-logging' | relative_url }}">Audit Logging</a></li>
+<li><a href="{{ '/security-controls/#dlp' | relative_url }}">Data Loss Prevention (DLP)</a></li>
 </ul>
 </div>
 
@@ -252,7 +260,11 @@ The process helps organizations identify, assess, and manage risks associated wi
 <h4>Governance Requirements</h4>
 <ul>
 <li>Data Retention Schedule</li>
-<li>Vendor Risk Assessment</li>
+<li>
+<a href="{{ '/security-controls/#third-party-risk-assessment' | relative_url }}">
+Third-Party Risk Assessment
+</a>
+</li>
 <li>Records of Processing Activities (ROPA)</li>
 <li>Written Information Security Program (WISP)</li>
 </ul>
@@ -261,10 +273,10 @@ The process helps organizations identify, assess, and manage risks associated wi
 <div class="wf-box ctl">
 <h4>Cybersecurity Controls</h4>
 <ul>
-<li>Encryption</li>
-<li>Access Control</li>
-<li>Audit Logging</li>
-<li>Security Monitoring</li>
+<li><a href="{{ '/security-controls/#encryption' | relative_url }}">Encryption</a></li>
+<li><a href="{{ '/security-controls/#access-control' | relative_url }}">Access Control</a></li>
+<li><a href="{{ '/security-controls/#audit-logging' | relative_url }}">Audit Logging</a></li>
+<li><a href="{{ '/security-controls/#security-monitoring' | relative_url }}">Security Monitoring</a></li>
 </ul>
 </div>
 
@@ -315,7 +327,11 @@ The process helps organizations identify, assess, and manage risks associated wi
 <ul>
 <li>Continuous Monitoring Program</li>
 <li>Escalation Procedure</li>
-<li>Vendor Risk Assessment</li>
+<li>
+<a href="{{ '/security-controls/#third-party-risk-assessment' | relative_url }}">
+Third-Party Risk Assessment
+</a>
+</li>
 <li>Data Retention Schedule</li>
 </ul>
 </div>
@@ -323,11 +339,11 @@ The process helps organizations identify, assess, and manage risks associated wi
 <div class="wf-box ctl">
 <h4>Cybersecurity Controls</h4>
 <ul>
-<li>Encryption</li>
-<li>Access Control</li>
-<li>Audit Logging</li>
-<li>Security Monitoring</li>
-<li>Third-Party Risk Assessment</li>
+<li><a href="{{ '/security-controls/#encryption' | relative_url }}">Encryption</a></li>
+<li><a href="{{ '/security-controls/#access-control' | relative_url }}">Access Control</a></li>
+<li><a href="{{ '/security-controls/#audit-logging' | relative_url }}">Audit Logging</a></li>
+<li><a href="{{ '/security-controls/#security-monitoring' | relative_url }}">Security Monitoring</a></li>
+<li><a href="{{ '/security-controls/#third-party-risk-assessment' | relative_url }}">Third-Party Risk Assessment</a></li>
 </ul>
 </div>
 
@@ -386,12 +402,12 @@ The process helps organizations identify, assess, and manage risks associated wi
 <div class="wf-box ctl">
 <h4>Cybersecurity Controls</h4>
 <ul>
-<li>Audit Logging</li>
-<li>Security Monitoring</li>
-<li>Secure Data Disposal</li>
-<li>Access Control</li>
-<li>Encryption</li>
-<li>Data-Loss Prevention (DLP)</li>
+<li><a href="{{ '/security-controls/#audit-logging' | relative_url }}">Audit Logging</a></li>
+<li><a href="{{ '/security-controls/#security-monitoring' | relative_url }}">Security Monitoring</a></li>
+<li><a href="{{ '/security-controls/#secure-data-disposal' | relative_url }}">Secure Data Disposal</a></li>
+<li><a href="{{ '/security-controls/#access-control' | relative_url }}">Access Control</a></li>
+<li><a href="{{ '/security-controls/#encryption' | relative_url }}">Encryption</a></li>
+<li><a href="{{ '/security-controls/#dlp' | relative_url }}">Data Loss Prevention (DLP)</a></li>
 </ul>
 </div>
 
